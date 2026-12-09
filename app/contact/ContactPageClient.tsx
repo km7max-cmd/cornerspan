@@ -126,6 +126,27 @@ export default function ContactPage() {
                 </div>
               </div>
             </div>
+
+            <div className="mt-8 border-t border-slate-200 pt-6 space-y-3 text-sm text-slate-600">
+              <div>
+                <strong className="text-slate-900">Publisher:</strong> Krish, Founder of CornerSpan (independent estimating resource, not a licensed engineering firm).
+              </div>
+              <div>
+                <strong className="text-slate-900">Direct Support Email:</strong> <a href="mailto:eenadutech@gmail.com" className="text-blue-600 underline">eenadutech@gmail.com</a>
+              </div>
+              <div>
+                <strong className="text-slate-900">Response Time:</strong> 1–2 business days.
+              </div>
+              <div>
+                <strong className="text-slate-900">When reporting calculation corrections, please include:</strong>
+                <ul className="mt-2 list-disc space-y-1 pl-5 text-slate-600">
+                  <li>Page URL and calculator mode</li>
+                  <li>Input values and units used</li>
+                  <li>Displayed result vs. expected result</li>
+                  <li>Supporting reference or manufacturer specification where available</li>
+                </ul>
+              </div>
+            </div>
           </div>
 
           {/* Right */}
@@ -248,4 +269,3 @@ export default function ContactPage() {
     </div>
   );
 }
-

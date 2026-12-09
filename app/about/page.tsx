@@ -12,7 +12,7 @@ export default function AboutPage() {
   return <article className="mx-auto max-w-4xl px-5 py-10 text-slate-700 sm:px-6 [&_p]:leading-8 [&_a]:text-blue-700 [&_a]:underline [&_a]:underline-offset-4">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
       "@context": "https://schema.org", "@type": "AboutPage", url: "https://www.cornerspan.com/about", name: "About CornerSpan",
-      mainEntity: { "@type": "Organization", "@id": "https://www.cornerspan.com/about#publisher", name: "CornerSpan", url: "https://www.cornerspan.com", logo: "https://www.cornerspan.com/logo-optimized.webp", founder: { "@type": "Person", name: "Krish" }, contactPoint: { "@type": "ContactPoint", contactType: "Editorial corrections and website support", email: "support@cornerspan.com", url: "https://www.cornerspan.com/contact" } }
+      mainEntity: { "@type": "Organization", "@id": "https://www.cornerspan.com/about#publisher", name: "CornerSpan", url: "https://www.cornerspan.com", logo: "https://www.cornerspan.com/logo-optimized.webp", founder: { "@type": "Person", name: "Krish" }, contactPoint: { "@type": "ContactPoint", contactType: "Editorial corrections and website support", email: "eenadutech@gmail.com", url: "https://www.cornerspan.com/contact" } }
     }).replace(/</g, "\\u003c") }} />
     <p className="text-sm font-bold uppercase tracking-wider text-blue-700">About CornerSpan</p>
     <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl">Construction estimates you can check</h1>
@@ -22,7 +22,7 @@ export default function AboutPage() {
     <section id="publisher" className="mt-10 scroll-mt-28 space-y-4 border-t border-slate-200 pt-8">
       <h2 className="text-2xl font-bold text-slate-950">Publisher and editorial responsibility</h2>
       <p>CornerSpan is published and maintained by Krish, Founder of CornerSpan. CornerSpan is an independent estimating resource and not a licensed engineering firm. A CornerSpan byline identifies publishing responsibility; it does not claim independent professional review by a licensed engineer.</p>
-      <p>To reach the publisher, email <a href="mailto:support@cornerspan.com">support@cornerspan.com</a> or use the <Link href="/contact">CornerSpan contact page</Link>. For a calculation or content correction, include the page URL, input values, units, expected result and a supporting reference where available. The <a href="#content-method">checking method below</a> explains how examples are reviewed.</p>
+      <p>To reach the publisher, email <a href="mailto:eenadutech@gmail.com">eenadutech@gmail.com</a> or use the <Link href="/contact">CornerSpan contact page</Link>. For a calculation or content correction, include the page URL, input values, units, expected result and a supporting reference where available. The <a href="#content-method">checking method below</a> explains how examples are reviewed.</p>
       <p>Articles show their update date when their content changes. Supplier prices, product coverage and local project requirements must be checked against the actual job before purchasing.</p>
     </section>
     <section className="mt-10 space-y-4 border-t border-slate-200 pt-8">
@@ -53,7 +53,7 @@ export default function AboutPage() {
 
     <section id="corrections" className="mt-10 scroll-mt-28 space-y-4 border-t border-slate-200 pt-8">
       <h2 className="text-2xl font-bold text-slate-950">Report a result that does not match</h2>
-      <p>Use the <Link href="/contact">contact page</Link> or email <a href="mailto:support@cornerspan.com">support@cornerspan.com</a> with the page URL, calculator mode, every input and unit, displayed result and result you expected. For product coverage, include the manufacturer specification. Those details allow the discrepancy to be reproduced instead of guessed.</p>
+      <p>Use the <Link href="/contact">contact page</Link> or email <a href="mailto:eenadutech@gmail.com">eenadutech@gmail.com</a> with the page URL, calculator mode, every input and unit, displayed result and result you expected. For product coverage, include the manufacturer specification. Those details allow the discrepancy to be reproduced instead of guessed.</p>
       <p>Recent changes include preserving small acre values in the Area Calculator, adding area-section transfers, and distinguishing retaining-block course counts from facing-brick estimates. Substantive article revisions carry an updated date so you can identify the version you read.</p>
     </section>
 
