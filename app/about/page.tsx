@@ -12,7 +12,7 @@ export default function AboutPage() {
   return <article className="mx-auto max-w-4xl px-5 py-10 text-slate-700 sm:px-6 [&_p]:leading-8 [&_a]:text-blue-700 [&_a]:underline [&_a]:underline-offset-4">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
       "@context": "https://schema.org", "@type": "AboutPage", url: "https://www.cornerspan.com/about", name: "About CornerSpan",
-      mainEntity: { "@type": "Organization", "@id": "https://www.cornerspan.com/about#publisher", name: "CornerSpan", url: "https://www.cornerspan.com", logo: "https://www.cornerspan.com/logo-optimized.webp", contactPoint: { "@type": "ContactPoint", contactType: "Editorial corrections and website support", url: "https://www.cornerspan.com/contact" } }
+      mainEntity: { "@type": "Organization", "@id": "https://www.cornerspan.com/about#publisher", name: "CornerSpan", url: "https://www.cornerspan.com", logo: "https://www.cornerspan.com/logo-optimized.webp", founder: { "@type": "Person", name: "Krish" }, contactPoint: { "@type": "ContactPoint", contactType: "Editorial corrections and website support", email: "support@cornerspan.com", url: "https://www.cornerspan.com/contact" } }
     }).replace(/</g, "\\u003c") }} />
     <p className="text-sm font-bold uppercase tracking-wider text-blue-700">About CornerSpan</p>
     <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl">Construction estimates you can check</h1>
@@ -21,8 +21,8 @@ export default function AboutPage() {
 
     <section id="publisher" className="mt-10 scroll-mt-28 space-y-4 border-t border-slate-200 pt-8">
       <h2 className="text-2xl font-bold text-slate-950">Publisher and editorial responsibility</h2>
-      <p>CornerSpan is the organization publisher responsible for this website, its calculator explanations, worked examples and corrections. A CornerSpan byline identifies that publishing responsibility; it does not identify a licensed engineer or claim independent professional review.</p>
-      <p>To reach the publisher, use the <Link href="/contact">CornerSpan contact page</Link>. For a calculation or content correction, include the page URL, input values, units, expected result and a supporting reference where available. The <a href="#content-method">checking method below</a> explains how examples are reviewed.</p>
+      <p>CornerSpan is published and maintained by Krish, Founder of CornerSpan. CornerSpan is an independent estimating resource and not a licensed engineering firm. A CornerSpan byline identifies publishing responsibility; it does not claim independent professional review by a licensed engineer.</p>
+      <p>To reach the publisher, email <a href="mailto:support@cornerspan.com">support@cornerspan.com</a> or use the <Link href="/contact">CornerSpan contact page</Link>. For a calculation or content correction, include the page URL, input values, units, expected result and a supporting reference where available. The <a href="#content-method">checking method below</a> explains how examples are reviewed.</p>
       <p>Articles show their update date when their content changes. Supplier prices, product coverage and local project requirements must be checked against the actual job before purchasing.</p>
     </section>
     <section className="mt-10 space-y-4 border-t border-slate-200 pt-8">
@@ -49,13 +49,11 @@ export default function AboutPage() {
       <p>Keep geometric quantity, quantity after an allowance and purchased quantity separate. A 94-lb bag of Portland cement is not an 80-lb bag of premixed concrete. Likewise, a metric solid-bar weight is not automatically the published weight of a US rebar size. The relevant pages explain these distinctions.</p>
       <h3 className="text-xl font-semibold text-slate-950">Sources and example prices</h3>
       <p>Product-specific coverage and technical background are linked to manufacturer or technical references where used. The project examples are illustrative calculations, not accounts of completed jobs. Prices labeled as examples are not current supplier quotes. Use the selected product's current specifications and your actual quote before ordering.</p>
-      <h3 className="text-xl font-semibold text-slate-950">Content preparation</h3>
-      <p>AI tools assist with drafting and editing some content and code. CornerSpan is the publisher shown in the article byline. That organization byline does not claim review by a licensed individual. Formulas, assumptions and source links are provided so readers can inspect the basis of an estimate.</p>
     </section>
 
     <section id="corrections" className="mt-10 scroll-mt-28 space-y-4 border-t border-slate-200 pt-8">
       <h2 className="text-2xl font-bold text-slate-950">Report a result that does not match</h2>
-      <p>Use the <Link href="/contact">contact page</Link> with the page URL, calculator mode, every input and unit, displayed result and result you expected. For product coverage, include the manufacturer specification. Those details allow the discrepancy to be reproduced instead of guessed.</p>
+      <p>Use the <Link href="/contact">contact page</Link> or email <a href="mailto:support@cornerspan.com">support@cornerspan.com</a> with the page URL, calculator mode, every input and unit, displayed result and result you expected. For product coverage, include the manufacturer specification. Those details allow the discrepancy to be reproduced instead of guessed.</p>
       <p>Recent changes include preserving small acre values in the Area Calculator, adding area-section transfers, and distinguishing retaining-block course counts from facing-brick estimates. Substantive article revisions carry an updated date so you can identify the version you read.</p>
     </section>
 
@@ -66,4 +64,3 @@ export default function AboutPage() {
     </section>
   </article>;
 }
-
