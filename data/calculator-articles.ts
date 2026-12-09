@@ -1064,8 +1064,8 @@ const articles: CalculatorArticle[] = [
   },
   {
     "slug": "roofing-calculation-guide",
-    "title": "How Many Shingle Bundles for a 20x30 Roof?",
-    "description": "Estimate shingle bundles from a 20x30 roof footprint, pitch and waste. Compare 3:12 and 6:12 slopes, roofing squares and product-specific bundle coverage.",
+    "title": "US Roofing Calculation Guide: Squares, Shingle Bundles & Pitch Factors",
+    "description": "Master US roofing material estimates with roof pitch multipliers, roofing squares, shingle bundle counts, waste factors, and worked examples for gable and hip roofs.",
     "category": "Roofing",
     "tags": [
       "roofing",
@@ -1076,11 +1076,11 @@ const articles: CalculatorArticle[] = [
     "publishedAt": "2026-10-26",
     "modifiedAt": "2026-10-26",
     "intro": [
-      "A 20x30 horizontal roof footprint at a uniform 6:12 pitch needs 23 shingle bundles when you allow 10% waste and each bundle covers 33.3 square feet. This excludes separate starter and ridge-cap products.",
-      "A floor plan gives you a starting point, not the finished roof surface. The pitch adds area, and overhangs can make the roof footprint larger than the building below it. Check what your measurements include before calculating bundles.",
-      "This article uses a simple uniform-pitch roof with a 20-by-30-foot footprint. It does not model valleys, dormers or multiple pitches. Use drawings or professional measurements where direct access would be unsafe."
+      "Accurate US roofing estimates require translating a horizontal building footprint into actual sloped surface area using roof pitch multipliers, factoring in waste allowances (10% for gable, 15% for complex hip or valley roofs), converting square footage into roofing squares, and calculating exact shingle bundle requirements.",
+      "A 20x30 horizontal roof footprint at a uniform 6:12 pitch needs 23 shingle bundles when you allow 10% waste and each bundle covers 33.3 square feet. This article also covers a second worked example for a 1,600 sq ft footprint gable roof, standard pitch factors, starter strips, ridge caps, and underlayment.",
+      "Use our interactive Roofing Calculator at /calculators/roofing to run project-specific measurements, test different pitch slopes, and compute total material quantities before ordering from your supplier."
     ],
-    "formula": "Roof area = horizontal footprint × √[1 + (pitch rise ÷ 12)²]; roofing squares = area ÷ 100",
+    "formula": "Roof area = horizontal footprint × √[1 + (pitch rise ÷ 12)²]; roofing squares = area ÷ 100; bundles = squares × 3 (or adjusted to product coverage)",
     "example": [
       [
         "Horizontal footprint",
@@ -1115,6 +1115,75 @@ const articles: CalculatorArticle[] = [
     ],
     "sections": [
       {
+        "id": "pitch-bundle-reference",
+        "title": "US Roof Pitch Multiplier & Shingle Bundle Reference Table",
+        "paragraphs": [
+          "The pitch factor (or multiplier) accounts for the steepness of the roof, converting horizontal footprint square footage into actual sloped surface area. Standard architectural shingles typically require 3 bundles per roofing square (100 sq ft), though coverage varies by manufacturer.",
+          "The reference table below outlines pitch multipliers and total shingle bundles needed for common footprint sizes (1,000, 1,500, 2,000, and 2,500 sq ft) with a standard 10% waste allowance included."
+        ],
+        "table": {
+          "caption": "Roof Pitch Multipliers & Shingle Bundles Needed (with 10% Waste & 3 Bundles/Square)",
+          "headers": [
+            "Roof Pitch",
+            "Pitch Multiplier",
+            "1,000 sq ft Footprint",
+            "1,500 sq ft Footprint",
+            "2,000 sq ft Footprint",
+            "2,500 sq ft Footprint"
+          ],
+          "rows": [
+            [
+              "4:12",
+              "1.0541",
+              "35 bundles",
+              "53 bundles",
+              "70 bundles",
+              "87 bundles"
+            ],
+            [
+              "6:12",
+              "1.1180",
+              "37 bundles",
+              "56 bundles",
+              "74 bundles",
+              "93 bundles"
+            ],
+            [
+              "8:12",
+              "1.2019",
+              "40 bundles",
+              "60 bundles",
+              "80 bundles",
+              "100 bundles"
+            ],
+            [
+              "10:12",
+              "1.3017",
+              "43 bundles",
+              "65 bundles",
+              "86 bundles",
+              "108 bundles"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "second-worked-example",
+        "title": "Second Worked Example: 1,600 sq ft Footprint Gable Roof (6:12 Pitch)",
+        "paragraphs": [
+          "To demonstrate a larger residential scale, consider a home with a 1,600 square foot horizontal footprint (e.g., 40 ft × 40 ft) finished with a gable roof at a 6:12 pitch.",
+          "1. Horizontal footprint area: 1,600 sq ft.\n2. 6:12 pitch multiplier: 1.118034.\n3. Sloped surface area: 1,600 × 1.118034 = 1,788.85 sq ft.\n4. Add 10% waste allowance for a simple gable roof: 1,788.85 × 1.10 = 1,967.74 sq ft.\n5. Convert to roofing squares: 1,967.74 ÷ 100 = 19.68 squares.\n6. Calculate shingle bundles at 3 bundles per square (or 33.3 sq ft per bundle): 1,967.74 ÷ 33.3 = 59.09, rounding up to 60 bundles of field shingles."
+        ]
+      },
+      {
+        "id": "waste-allowance-rules",
+        "title": "Waste Allowance Rules & Accessory Materials",
+        "paragraphs": [
+          "Waste allowances compensate for cutting errors, starter courses, gable rakes, and hip/valley cuts. Standard guidelines recommend a 10% waste allowance for simple gable roofs, whereas hip roofs, roofs with multiple dormers, and intersecting valleys require 15% to 20% waste due to increased cutting waste.",
+          "Remember that field shingle bundle counts exclude accessory products. You must separately calculate starter strips (measured in linear feet along eaves and rakes), ridge caps (measured in linear feet along ridges and hips, typically yielding ~20-30 linear feet per bundle), and underlayment rolls (synthetic felt or ice-and-water shield covering the deck)."
+        ]
+      },
+      {
         "id": "size-comparison",
         "title": "Compare 3:12 and 6:12 roof pitches",
         "paragraphs": [
@@ -1138,16 +1207,8 @@ const articles: CalculatorArticle[] = [
         ]
       },
       {
-        "id": "section-3",
-        "title": "Use a project-specific allowance",
-        "paragraphs": [
-          "The example’s 10% allowance demonstrates the calculation. Roof geometry, layout, cuts and the product’s installation pattern affect the allowance needed. Separate areas with different pitches before adding their adjusted quantities.",
-          "A simple rectangle calculator cannot fully describe a complex roof from one pair of dimensions. Compare the estimate with the roof plan and contractor’s takeoff. Valleys, penetrations and changes in roof shape need explicit attention."
-        ]
-      },
-      {
         "id": "ordering-decisions",
-        "title": "Does your 20x30 measurement include the overhangs?",
+        "title": "Does your measurement include the overhangs?",
         "paragraphs": [
           "If 20x30 feet describes the building and the roof projects 1 foot beyond every side, the horizontal roof footprint becomes 22x32 feet, or 704 square feet. At a uniform 6:12 pitch, that gives about 787.10 square feet of sloped surface before waste.",
           "With a 10% allowance, the adjusted surface is about 865.81 square feet. At the example's 33.3 square feet per bundle, round up to 27 bundles. That's four more than the 23-bundle example without those added overhangs. Don't add the overhang a second time if your original measurements already extend to the roof edges.",
@@ -1156,43 +1217,40 @@ const articles: CalculatorArticle[] = [
       },
       {
         "id": "section-4",
-        "title": "Check the pricing basis in the Roofing Calculator",
+        "title": "Use the Roofing Calculator",
         "paragraphs": [
-          "Enter 20 ft by 30 ft, 6:12 pitch, 10% waste and 33.3 sq ft bundle coverage. The calculator should show about 7.38 roofing squares and 23 bundles. Its optional price-per-square calculation rounds the square quantity up to a whole square before pricing.",
-          "At an illustrative $150 per square, eight rounded squares produce a $1,200 material estimate. A separate quote of $50 per bundle would instead make 23 bundles cost $1,150. These are different pricing assumptions, not a contradiction. Underlayment, flashing, ventilation, tear-off, disposal, labor and tax remain separate."
+          "Enter your roof dimensions, pitch, waste percentage, and bundle coverage into the interactive Roofing Calculator at /calculators/roofing. The tool computes sloped surface area, roofing squares, and total bundle quantities instantly.",
+          "Check the drawing and supplier packaging before placing your order. Underlayment, flashing, ventilation, tear-off, disposal, labor, and tax remain separate line items in a complete roofing estimate."
         ]
       }
     ],
     "mistakes": [
       "Applying pitch to area that is already measured on the slope.",
-      "Ignoring overhangs.",
-      "Assuming all bundles have identical coverage.",
-      "Treating the field-shingle estimate as a complete roof-system price."
+      "Ignoring overhangs and eaves in the horizontal footprint.",
+      "Using a 10% gable waste factor on a complex hip and valley roof.",
+      "Assuming field shingle bundles include starter strips and ridge caps.",
+      "Treating the field-shingle estimate as a complete installed roof-system price."
     ],
     "faqs": [
       {
         "question": "What is a roofing square?",
-        "answer": "It is 100 square feet of roof surface."
+        "answer": "It is 100 square feet of finished roof surface."
       },
       {
-        "question": "How many bundles are in a square?",
-        "answer": "Use the selected product’s stated coverage; there is no single bundle count that fits every shingle."
+        "question": "How many shingle bundles are in a square?",
+        "answer": "Most standard architectural shingles require 3 bundles per roofing square, but always verify the manufacturer's stated bundle coverage."
       },
       {
-        "question": "Does a 600-square-foot footprint need six squares?",
-        "answer": "Only if the relevant roof surface were flat and no allowance applied. Pitch increases sloped surface area."
+        "question": "What waste allowance should I use for a hip roof?",
+        "answer": "Use 15% to 20% waste for hip and valley roofs due to diagonal cuts, compared to 10% for simple gable roofs."
       },
       {
-        "question": "Why is my cost based on eight squares?",
-        "answer": "The example calculator pricing rounds 7.379 squares up to eight whole squares before applying a per-square price."
+        "question": "How do I calculate bundles for a 1,600 sq ft footprint?",
+        "answer": "For a 1,600 sq ft footprint at a 6:12 pitch with 10% waste, sloped area is 1,788.85 sq ft, waste-adjusted area is 1,967.74 sq ft (19.68 squares), requiring approximately 60 bundles."
       },
       {
-        "question": "Can this model a complex roof?",
-        "answer": "Calculate separate roof sections or use a detailed takeoff. One rectangle and pitch cannot represent every feature."
-      },
-      {
-        "question": "Are ridge caps included?",
-        "answer": "Not necessarily. Estimate accessory products using their own coverage and installation requirements."
+        "question": "Are ridge caps and starter strips included in field bundle counts?",
+        "answer": "No. Starter strips and ridge caps are specialized accessory products calculated separately using linear footage."
       }
     ],
     "sources": [
