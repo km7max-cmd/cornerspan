@@ -38,7 +38,7 @@ export default function CalculatorArticle({ article }: {article:ArticleData}) {
   const data={"@context":"https://schema.org","@graph":[
     {"@type":"Article","@id":`${url}#article`,headline:article.title,description:article.description,mainEntityOfPage:url,
       datePublished:article.publishedAt,dateModified:article.modifiedAt,inLanguage:"en-US",image:article.image?`${origin}${illustration?.social ?? article.image}`:undefined,
-      author:{"@type":"Organization",name:"CornerSpan",url:`${origin}/about#publisher`},publisher:{"@type":"Organization",name:"CornerSpan",url:origin}},
+      author:{"@type":"Person",name:"Krish",url:`${origin}/about`},publisher:{"@type":"Organization",name:"CornerSpan",url:origin}},
     {"@type":"BreadcrumbList",itemListElement:[
       {"@type":"ListItem",position:1,name:"Home",item:origin},
       {"@type":"ListItem",position:2,name:"Blog",item:`${origin}/blog`},
@@ -51,7 +51,7 @@ export default function CalculatorArticle({ article }: {article:ArticleData}) {
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(data).replace(/</g,'\\u003c')}} />
     <nav aria-label="Breadcrumb" className="flex flex-wrap gap-2 text-sm"><Link className="text-blue-700 underline" href="/">Home</Link><span aria-hidden="true">/</span><Link className="text-blue-700 underline" href="/blog">Blog</Link><span aria-hidden="true">/</span><span>{article.category}</span></nav>
     <h1 className="mt-5 text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl">{article.title}</h1>
-    <p className="mt-3 text-sm text-slate-500">By <Link href="/about#publisher" className="underline">CornerSpan</Link> · Updated <time dateTime={article.modifiedAt}>{new Date(`${article.modifiedAt}T12:00:00Z`).toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'})}</time></p>
+    <p className="mt-3 text-sm text-slate-500">By <Link href="/about" className="underline">Krish</Link> · CornerSpan · Updated <time dateTime={article.modifiedAt}>{new Date(`${article.modifiedAt}T12:00:00Z`).toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'})}</time></p>
     {article.intro.map(p=><p key={p} className="mt-4">{p}</p>)}
     {hasPitchHelper && <RoofPitchHelper />}
     <Link className="my-5 inline-flex rounded-xl bg-blue-700 px-5 py-3 font-bold text-white" href={article.calculatorHref}>{article.calculatorHref === "/calculators" ? "Browse construction calculators" : `Open the ${calculator.replace(/-/g, " ")} calculator`} →</Link>

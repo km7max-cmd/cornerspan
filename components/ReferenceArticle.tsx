@@ -49,7 +49,7 @@ export default function ReferenceArticle({ title, description, path, collection 
   const data = { "@context": "https://schema.org", "@graph": [
     { "@type": "Article", "@id": `${url}#article`, headline: title, description, mainEntityOfPage: url, inLanguage: "en-US",
       dateModified: modifiedAt, ...(illustration ? { image: `${origin}${illustration.social}` } : {}), ...(publishedAt ? { datePublished: publishedAt } : {}),
-      author: { "@type": "Organization", name: "CornerSpan", url: `${origin}/about#publisher` },
+      author: { "@type": "Person", name: "Krish", url: `${origin}/about` },
       publisher: { "@type": "Organization", name: "CornerSpan", url: origin } },
     { "@type": "BreadcrumbList", itemListElement: [
       { "@type": "ListItem", position: 1, name: "Home", item: origin },
@@ -61,7 +61,7 @@ export default function ReferenceArticle({ title, description, path, collection 
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />
     <Link href={`/${collection}`} className="article-back font-semibold text-blue-700">← {collectionTitle}</Link>
     <h1 className="mt-5 text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl">{title}</h1>
-    <p className="mt-4 text-sm text-slate-600">By <Link href="/about#publisher">CornerSpan</Link> · Updated <time dateTime={modifiedAt}>{illustration ? "October 29, 2026" : "October 28, 2026"}</time></p>
+    <p className="mt-4 text-sm text-slate-600">By <Link href="/about">Krish</Link> · CornerSpan · Updated <time dateTime={modifiedAt}>{illustration ? "October 29, 2026" : "October 28, 2026"}</time></p>
     <p className="mt-5 text-lg">{description}</p>
     {illustration && <figure className="mt-7 overflow-hidden rounded-xl border border-slate-200 bg-slate-50">
       <Image src={illustration.src} alt={illustration.alt} width={illustration.width} height={illustration.height} sizes="(max-width: 768px) 100vw, 848px" unoptimized className="h-auto w-full" />

@@ -95,9 +95,9 @@ const articleJsonLd = {
     "@id": ARTICLE_URL,
   },
   author: {
-    "@type": "Organization",
-    name: "CornerSpan",
-    url: "https://www.cornerspan.com",
+    "@type": "Person",
+    name: "Krish",
+    url: "https://www.cornerspan.com/about",
   },
   publisher: {
     "@type": "Organization",

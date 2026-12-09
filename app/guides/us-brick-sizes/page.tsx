@@ -118,7 +118,7 @@ export default function USBrickSizesGuide() {
           <h1 className="mt-2 max-w-4xl text-4xl font-black tracking-tight text-slate-950 md:text-5xl">
             US Brick Sizes & Dimensions Chart
           </h1>
-          <p className="mt-3 text-sm text-slate-600">Updated <time dateTime="2026-11-08">November 8, 2026</time> · CornerSpan</p>
+          <p className="mt-3 text-sm text-slate-600">By <Link href="/about" className="underline">Krish</Link> · CornerSpan · Updated <time dateTime="2026-11-08">November 8, 2026</time></p>
 
           <p className="mt-5 max-w-3xl text-base leading-8 text-slate-600 md:text-lg">
             A practical reference for common brick sizes used in the United

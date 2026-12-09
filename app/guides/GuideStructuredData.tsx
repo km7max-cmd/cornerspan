@@ -12,7 +12,7 @@ export default function GuideStructuredData({ title, description, slug, image, m
     {"@type":"Article", "@id":`${url}#article`, headline:title, description, mainEntityOfPage:url, inLanguage:"en-US",
       ...(modifiedAt ? {dateModified:modifiedAt} : {}),
       ...(image ? {image:`${origin}${image}`} : {}),
-      author:{"@type":"Organization", name:"CornerSpan", url:origin}, publisher:{"@type":"Organization", name:"CornerSpan", url:origin}},
+      author:{"@type":"Person", name:"Krish", url:`${origin}/about`}, publisher:{"@type":"Organization", name:"CornerSpan", url:origin}},
     {"@type":"BreadcrumbList", itemListElement:[
       {"@type":"ListItem",position:1,name:"Home",item:origin},
       {"@type":"ListItem",position:2,name:"Construction Guides",item:`${origin}/guides`},

@@ -27,7 +27,7 @@ export default function SteelWeightGuide() {
     <FAQSchema faqs={faqs} />
     <Link href="/guides" className="font-semibold text-blue-700 underline">Construction Guides</Link>
     <h1 className="mt-5 text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl">US Rebar Weight Guide: Pounds, Bar Sizes and Cost</h1>
-    <p className="mt-3 text-sm">Updated <time dateTime="2026-11-08">November 8, 2026</time> · <Link href="/about#publisher" className="underline">CornerSpan</Link></p>
+    <p className="mt-3 text-sm">By <Link href="/about" className="underline">Krish</Link> · CornerSpan · Updated <time dateTime="2026-11-08">November 8, 2026</time></p>
     <p className="mt-5">To estimate reinforcing steel for a US project, multiply the total length of each bar size by its nominal weight per foot. Add the sizes separately, then total the pounds. This guide walks through a material takeoff, an ordering allowance and a sample USD budget.</p>
     <p className="mt-3">Use approved drawings or a bar schedule to establish the reinforcement first. A weight estimate does not select the reinforcement needed for a slab, beam, footing or wall.</p>
     <Link href="/calculators/steel" className="my-5 inline-flex rounded-xl bg-blue-700 px-5 py-3 font-bold text-white">Open Steel Weight Calculator →</Link>
