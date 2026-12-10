@@ -19,8 +19,8 @@ const articles: CalculatorArticle[] = [
   ...planningArticles,
   {
     "slug": "paver-calculation-guide",
-    "title": "How Many Pavers for a 10x10 Patio? Sizes & Waste",
-    "description": "Estimate pavers for a 10x10 patio with 12x12 or 4x8 units. Compare counts, cutting allowances, pallet coverage and a worked material-cost example.",
+    "title": "US Paver Calculation Guide: Patio Sizes, Waste & Base Materials",
+    "description": "Learn how to perform a precise paver calculation for patios and walkways. Compare US paver sizes (4x8, 6x9, 12x12), waste allowances, gravel base depth, and worked examples.",
     "category": "Landscaping",
     "tags": [
       "paver",
@@ -29,11 +29,11 @@ const articles: CalculatorArticle[] = [
     ],
     "calculatorHref": "/calculators/paver",
     "publishedAt": "2026-10-26",
-    "modifiedAt": "2026-10-26",
+    "modifiedAt": "2026-10-29",
     "intro": [
-      "A 10x10 patio needs 110 pavers if each covers 1 square foot and you allow 10% for cuts. With 4x8-inch installed coverage, the same patio needs 495 pavers including that allowance.",
-      "A piece count is only half the shopping decision. A small paver might look cheaper on the shelf but take several times as many pieces to cover your patio. Start with installed coverage, then compare what each finished square foot will cost.",
-      "The example below uses a simple square patio and single-size pavers. Its 10% allowance and $2 unit price are illustrative inputs, not requirements or current market prices. Use the dimensions and coverage supplied for your selected product."
+      "A successful paver calculation ensures you purchase the exact quantity of units required for your patio without running short mid-project. For instance, a 10x10 patio needs 110 pavers if each covers one square foot and you allow 10% for cuts, whereas 4x8-inch units require 495 pavers for the same area.",
+      "Piece count is only half the shopping decision. A smaller paver might look economical per piece but requires significantly more units per square foot. Start by determining installed coverage, then account for laying patterns and cutting losses before visiting the supplier.",
+      "This guide covers standard US paver dimensions, coverage tables, waste allowances for straight and curved layouts, recommended gravel base depths, and two complete worked examples including a 12x16 patio."
     ],
     "formula": "Pavers to order = round up [patio area ÷ paver coverage × (1 + waste % ÷ 100)]",
     "example": [
@@ -60,84 +60,93 @@ const articles: CalculatorArticle[] = [
     ],
     "sections": [
       {
-        "id": "size-comparison",
-        "title": "Compare 10x10 and 10x12 patios",
+        "id": "paver-sizes-and-coverage",
+        "title": "Paver Calculation for Common US Patio Sizes",
         "paragraphs": [
-          "A 10x12-foot patio has 120 square feet. At one square foot per paver and 10% extra, order 132 pieces. At 4x8-inch coverage, the adjusted count is 594 pieces. Confirm installed coverage with the supplier before using either count."
+          "Different paver formats yield drastically different unit counts per square foot. Selecting the right size affects both installation labor and aesthetic proportions.",
+          "The reference table below outlines net coverage and unit requirements for 100 square feet across five standard US paver formats, before cutting waste."
+        ],
+        "table": {
+          "caption": "Net coverage per paver and units needed for 100 square feet across common US paver sizes, before cutting allowance.",
+          "headers": ["Paver Style", "Nominal Dimensions (in)", "Sq Ft per Paver", "Net Pavers per 100 Sq Ft", "Pavers with 10% Waste"],
+          "rows": [
+            ["Standard Brick", "4 × 8", "0.22", "450", "495"],
+            ["Square Paver", "6 × 6", "0.25", "400", "440"],
+            ["Cobble / Rectangle", "6 × 9", "0.375", "267", "294"],
+            ["Patio Slab", "12 × 12", "1.00", "100", "110"],
+            ["Stepping Stone", "16 × 16", "1.78", "56", "62"]
+          ]
+        }
+      },
+      {
+        "id": "waste-and-base-depth",
+        "title": "Executing Your Paver Calculation: Waste and Base Materials",
+        "paragraphs": [
+          "Accurate material planning requires factoring in both cutting waste and foundational subbase depth to prevent settling and frost heaving.",
+          "Consider these key installation parameters when budgeting your project:"
+        ],
+        "bullets": [
+          "Waste allowance: Add 5% to 10% for straight running bond patterns, and 10% to 15% for herringbone, diagonal, or curved patio edges.",
+          "Crushed gravel base depth: Excavate and install 4 to 6 inches of compacted crushed aggregate (such as dense-grade aggregate or ¾-inch minus) for standard residential pedestrian patios.",
+          "Bedding sand depth: Lay exactly 1 inch of clean concrete sand (uncompacted) as a screeded leveling bed directly beneath the pavers."
         ]
       },
       {
-        "id": "section-1",
-        "title": "Measure the patio and the paver coverage",
+        "id": "second-worked-example",
+        "title": "Worked Example: 12x16 Patio Using 6x9 Pavers",
         "paragraphs": [
-          "Break an L-shaped patio into rectangles and add their areas. Deduct permanent planting beds or other spaces that will not be paved. Measure the layout rather than relying on the dimensions of an old sketch.",
-          "Convert paver dimensions from inches to square feet by dividing length × width by 144. Nominal product names do not always equal installed dimensions. A multi-size pattern may be sold by layer or pallet, so use its published coverage instead of treating every unit as the same rectangle."
-        ]
-      },
-      {
-        "id": "section-2",
-        "title": "Allow for cuts, then round the purchase quantity",
-        "paragraphs": [
-          "A straight rectangular layout and a diagonal border can have different cutting losses. Choose an allowance from the actual design, including curves and edge pieces. Keep the underlying area calculation unrounded until the final piece count.",
-          "For a 10-by-12-foot patio, keep the full 120-square-foot area through the calculation and round only the final order. If a pack holds 20 one-square-foot pavers, the 132-piece adjusted requirement needs seven packs, or 140 purchased pieces. Price those seven packs when comparing suppliers."
-        ]
-      },
-      {
-        "id": "section-3",
-        "title": "Turn pieces into a complete materials budget",
-        "paragraphs": [
-          "The $220 example covers pavers only. Add separate quotes for base aggregate, bedding material, jointing material, edging and delivery. Installed depth for the base depends on the approved pavement section, soil, drainage and intended loading; it cannot be selected from surface area alone.",
-          "If purchasing by pallet, divide the required coverage by the supplier’s pallet coverage and round up only where full pallets are required. Price the actual purchased quantity and check whether unused full packs can be returned."
+          "To demonstrate a larger installation, consider a rectangular outdoor living area measuring 12 by 16 feet paved with 6x9-inch cobble units.",
+          "First, calculate the total surface area by multiplying length by width. Then divide by the individual paver square footage and apply a 10% waste factor.",
+          "Surface area: 12 ft × 16 ft = 192 sq ft. Paver face: 6 × 9 ÷ 144 = 0.375 sq ft. Net count: 192 ÷ 0.375 = 512 pavers. With 10% waste: 512 × 1.10 = 563.2, rounded up to 564 pavers. At $2.50 per paver, the material total is $1,410."
         ]
       },
       {
         "id": "ordering-decisions",
-        "title": "Compare two pavers before you choose",
+        "title": "Turn pieces into a complete materials budget",
         "paragraphs": [
-          "Suppose a 12x12 paver costs $2 and a 4x8 paver costs $0.60. Using the coverage assumptions above, the larger unit costs $2 per square foot before waste. The smaller unit needs 4.5 pieces per square foot, so it costs $2.70 per square foot. The lower sticker price is the more expensive surface in this example.",
-          "For the 10x10 patio with 10% extra, the two material totals are $220 for 110 large pavers and $297 for 495 small pavers. These are made-up prices to show the comparison, not quotes. Pattern, color, load rating and installation requirements still need to suit your project.",
-          "Before placing the order, write down the product name, installed coverage, pieces per pack, required packs and delivery charge. If the supplier prices a mixed-size kit by pallet, compare its stated coverage directly with your adjusted patio area. Keep edging and base quantities on separate lines so they don't disappear from the budget."
+          "The paver count is only part of the investment. Add separate line items for base gravel, bedding sand, polymeric jointing sand, edge restraint, and delivery fees.",
+          "Before placing your order, confirm whether the manufacturer sells by the piece, layer, or full pallet, and verify return policies for unopened full bundles."
         ]
       },
       {
         "id": "section-4",
-        "title": "Use the Paver Calculator",
+        "title": "Use the Online Calculator",
         "paragraphs": [
-          "Enter project length and width in feet, then paver length and width in inches. Set the waste percentage and optional unit price, and calculate. A 10 × 10 ft project with 12 × 12 in pavers, 10% waste and a $2 price should produce 110 pieces and $220.",
-          "Check the drawing and supplier packaging before treating the output as an order. For mixed-size kits, use the vendor’s pattern coverage and compare it with the calculator’s area result."
+          "Enter your project length and width in feet, followed by paver dimensions in inches. Adjust the waste percentage and unit price to generate an immediate estimate.",
+          "Always double-check your physical layout and supplier packaging before finalizing delivery schedules."
         ]
       }
     ],
     "mistakes": [
-      "Using inches as though they were feet.",
-      "Adding a second allowance to a pallet quote that already includes it.",
-      "Assuming base material is included in the paver count.",
-      "Ignoring partial pavers needed at curved edges."
+      "Using inches as though they were feet when calculating surface area.",
+      "Forgetting to include extra units for curved or diagonal cut lines.",
+      "Assuming crushed gravel and bedding sand are included in the paver count.",
+      "Failing to account for full pallet ordering increments."
     ],
     "faqs": [
       {
         "question": "How many 12-inch pavers cover 100 square feet?",
-        "answer": "If each paver covers exactly one square foot, 100 pieces cover the area before cuts. A 10% allowance gives 110 pieces."
+        "answer": "If each paver covers exactly one square foot, 100 pieces cover the area before cuts. A 10% allowance brings the total to 110 pieces."
       },
       {
         "question": "How many 4-by-8-inch pavers cover a square foot?",
-        "answer": "A 4-by-8-inch rectangular face covers 32/144 square feet, or 4.5 pieces per square foot before waste. Confirm the product’s installed module."
+        "answer": "A standard 4-by-8-inch brick covers 32/144 square feet, requiring 4.5 pieces per square foot before waste."
       },
       {
-        "question": "Is 10% waste always required?",
-        "answer": "No. It is the assumption in this example. Pattern, borders, curves and breakage affect the allowance."
+        "question": "What waste percentage should I use for curves?",
+        "answer": "Use 10% to 15% waste for complex curves, herringbone patterns, or diagonal borders to account for extra cutting."
       },
       {
-        "question": "Can I estimate mixed-size paver kits?",
-        "answer": "Use the kit’s coverage per layer or pallet; a single rectangular paver size does not represent every pattern."
+        "question": "How deep should the gravel base be?",
+        "answer": "For standard residential patios, excavate and compact 4 to 6 inches of crushed stone base beneath a 1-inch sand bedding layer."
       },
       {
-        "question": "Does the result include sand and base?",
-        "answer": "No. Estimate each separate layer using its area and specified depth."
+        "question": "Does the paver count include jointing sand?",
+        "answer": "No. Polymeric jointing sand must be calculated and purchased separately based on joint width and paver thickness."
       },
       {
-        "question": "Should I round the patio area first?",
-        "answer": "Keep full precision through the calculation, then round the final pieces or required packs up."
+        "question": "Should I round the area before calculating pieces?",
+        "answer": "Keep exact decimal precision through your area calculation, and round only the final purchase quantity up."
       }
     ],
     "sources": [
@@ -488,8 +497,8 @@ const articles: CalculatorArticle[] = [
   },
   {
     "slug": "asphalt-calculation-guide",
-    "title": "How Many Tons of Asphalt for a 20x50 Driveway?",
-    "description": "Calculate asphalt tons for a 20x50 driveway at 2, 3 or 4 inches. See density assumptions, compacted volume, a 5% allowance and a material-cost example.",
+    "title": "US Asphalt Calculation Guide: Tons, Square Footage & Compacted Depth",
+    "description": "Calculate asphalt tons for driveways by square footage, compacted depth, and material density. Includes US tonnage reference tables, waste allowance, and worked examples.",
     "category": "Paving",
     "tags": [
       "asphalt",
@@ -498,11 +507,11 @@ const articles: CalculatorArticle[] = [
     ],
     "calculatorHref": "/calculators/asphalt",
     "publishedAt": "2026-10-26",
-    "modifiedAt": "2026-10-26",
+    "modifiedAt": "2026-10-29",
     "intro": [
-      "A 20x50 driveway at 3 inches thick requires 18.125 US tons at an assumed compacted density of 145 pounds per cubic foot. A 5% allowance raises that estimate to about 19.03 tons.",
-      "An asphalt quote is easier to check when area, finished thickness and tons appear on separate lines. That lets you see whether two contractors are pricing the same amount of pavement before you compare their totals.",
-      "This is a quantity calculation, not a pavement design. The example’s thickness, density and allowance are assumptions for the arithmetic. Traffic, subgrade, drainage and the selected mix determine the project specification."
+      "Performing an accurate asphalt calculation ensures you order the correct tonnage of hot mix for your driveway or parking pad without running short or over-ordering. For instance, a 20x50 driveway at 3 inches compacted thickness requires 18.125 US tons at a standard density of 145 pounds per cubic foot.",
+      "An asphalt quote is much easier to evaluate when area, finished thickness, and tons are broken down separately. This transparency lets you verify that competing paving contractors are pricing the exact same material volume before comparing their total bids.",
+      "This is a material quantity estimate rather than a structural pavement design. Subgrade conditions, expected traffic loads, drainage requirements, and local geotechnical specifications dictate the final engineering design."
     ],
     "formula": "US tons = length (ft) × width (ft) × thickness (in) ÷ 12 × density (lb/cu ft) ÷ 2,000",
     "example": [
@@ -534,102 +543,109 @@ const articles: CalculatorArticle[] = [
     ],
     "sections": [
       {
-        "id": "size-comparison",
-        "title": "Compare 2-, 3- and 4-inch asphalt quantities",
+        "id": "asphalt-calculation-reference",
+        "title": "Asphalt Calculation Reference Table for Common US Driveways",
         "paragraphs": [
-          "For the same 1,000-square-foot area and density, 2 inches requires about 12.08 US tons, 3 inches 18.13 tons and 4 inches 24.17 tons before an allowance. With 5% extra, these become about 12.69, 19.03 and 25.38 tons. These are quantity comparisons, not pavement thickness recommendations; use the project specification and supplier density."
+          "Different driveway dimensions and compacted depths produce wide variations in required tonnage. Using standard asphalt density of 145 pounds per cubic foot, the reference table below outlines net material requirements before waste."
+        ],
+        "table": {
+          "caption": "US asphalt tonnage requirements across standard driveway sizes and compacted depths (at 145 lb/cu ft density, before waste).",
+          "headers": ["Driveway Size (ft)", "Area (sq ft)", "2-Inch Depth", "3-Inch Depth", "4-Inch Depth"],
+          "rows": [
+            ["10 × 20", "200", "3.63 tons", "5.44 tons", "7.25 tons"],
+            ["12 × 40", "480", "8.70 tons", "13.05 tons", "17.40 tons"],
+            ["20 × 50", "1,000", "12.08 tons", "18.13 tons", "24.17 tons"],
+            ["24 × 50", "1,200", "14.50 tons", "21.75 tons", "29.00 tons"]
+          ]
+        }
+      },
+      {
+        "id": "thickness-and-waste",
+        "title": "Executing Your Asphalt Calculation: Thickness and Waste",
+        "paragraphs": [
+          "Selecting the correct compacted thickness and accounting for handling waste ensures smooth project execution. Keep these US construction standards in mind:"
+        ],
+        "bullets": [
+          "Walkways & light paths: 2 inches of compacted hot mix asphalt over a stable aggregate subbase.",
+          "Standard residential driveways: 2.5 to 3 inches of compacted asphalt for passenger vehicles and light trucks.",
+          "Heavy-duty driveways & RV pads: 4 inches or more of compacted asphalt placed in multiple lifts for heavy vehicle loads.",
+          "Compaction and waste allowance: Add 5% to 10% extra material to account for irregular subgrades, edge spills, and compaction loss."
         ]
       },
       {
-        "id": "section-1",
-        "title": "Measure the actual paving footprint",
+        "id": "second-worked-example",
+        "title": "Worked Example: 12x40 Foot Driveway at 3 Inches",
         "paragraphs": [
-          "Separate a driveway, apron and parking pad into simple shapes. Add their areas and deduct sections that will remain unpaved. If the driveway widens, measure multiple widths rather than multiplying its narrowest width by the entire length.",
-          "Use the compacted lift thickness specified for the work. Inches must be divided by 12 before combining them with length and width in feet. An error in depth affects the entire tonnage estimate."
+          "To illustrate a medium residential project, consider a 12 by 40 foot driveway paved at a 3-inch compacted depth.",
+          "First, compute the total surface area: 12 ft × 40 ft = 480 sq ft. Next, determine the compacted volume: 480 × 3 ÷ 12 = 120 cu ft. Multiplying by the 145 lb/cu ft density and dividing by 2,000 yields 8.7 US tons. Adding a 5% waste allowance results in 9.135 US tons. At an illustrative material rate of $100 per ton, the material subtotal is $913.50."
         ]
       },
       {
-        "id": "section-2",
-        "title": "Confirm the density and unit of sale",
+        "id": "ordering-and-quotes",
+        "title": "Comparing Quotes and Managing Plant Deliveries",
         "paragraphs": [
-          "The 145 lb/cu ft value here is an example input. Confirm the appropriate density with the mix supplier or contractor; mix composition and compaction matter. The Asphalt Paving Handbook discusses how materials and construction conditions affect compaction.",
-          "A US short ton is not a metric tonne. If a supplier quotes metric tonnes, convert consistently: one US short ton is about 0.907185 metric tonne. Do not apply a price per tonne directly to a result labeled US tons."
-        ]
-      },
-      {
-        "id": "section-3",
-        "title": "Apply allowances without counting compaction twice",
-        "paragraphs": [
-          "The example starts with finished compacted volume and a density appropriate to that basis. Do not add a loose-volume compaction factor on top of it without understanding what the supplier’s conversion already includes.",
-          "Keep a separate allowance for defined measurement uncertainty, irregular areas or handling needs. Five percent is used only to show the calculation. Confirm final delivery quantities, plant dispatch increments and any minimum charges before scheduling."
-        ]
-      },
-      {
-        "id": "ordering-decisions",
-        "title": "Why two driveway estimates can show different tonnage",
-        "paragraphs": [
-          "For the 1,000-square-foot example, increasing thickness from 3 to 4 inches increases volume by one-third. At the same assumed density, that adds about 6.04 US tons before any allowance. A quote based on 4 inches shouldn't be compared with a 3-inch quote as though the material quantities were identical.",
-          "Ask each supplier or contractor to state the paved area, compacted thickness, mix density, included allowance and whether the quote covers base work. Keep delivery, minimum-load charges and installation separate from a material-only price. This makes differences visible without guessing which quote is correct.",
-          "If the supplier gives density in pounds per cubic foot, use that value directly in the calculation. If the quote gives only a total price per ton, don't infer density from price. Confirm the design thickness with the person responsible for the pavement specification; the calculator only estimates the resulting quantity."
+          "When reviewing contractor bids, verify whether pricing includes base grading, compaction equipment, tack coat, and delivery minimums or if those items are billed separately.",
+          "Ensure suppliers quote in US short tons (2,000 lbs) rather than metric tonnes (2,204.6 lbs) to avoid a 10% quantity discrepancy when trucks arrive at the jobsite."
         ]
       },
       {
         "id": "section-4",
-        "title": "Use the Asphalt Calculator and compare quotes",
+        "title": "Using the Asphalt Calculator",
         "paragraphs": [
-          "Select US units, enter 20 ft by 50 ft, choose a 3-inch compacted thickness and enter the assumed density of 145 lb/cu ft. Set 5% waste and $100 per US ton to reproduce the example. The displayed tonnage is rounded; costs should be based on full precision or the actual invoiced quantity.",
-          "The sample $1,903.13 covers asphalt material at the assumed rate. Base preparation, demolition, trucking, placement, compaction, equipment and taxes may be separate. Ask for an itemized scope and check that both quotes use the same area and pavement section."
+          "Enter your measured length and width in feet, select the required compacted thickness in inches, and input the supplier's verified mix density. Adjust the waste percentage and unit price to finalize your material budget.",
+          "Always confirm final delivery slips against your ordered tonnage before trucks leave the plant."
         ]
       }
     ],
     "mistakes": [
-      "Using loose thickness as finished thickness.",
-      "Entering 3 feet instead of 3 inches.",
-      "Confusing US tons and metric tonnes.",
-      "Treating material cost as the full installed driveway price."
+      "Using uncompacted loose thickness instead of specified finished depth.",
+      "Confusing US short tons with metric tonnes during supplier comparisons.",
+      "Forgetting to include a 5% to 10% waste allowance for irregular edges.",
+      "Assuming material-only pricing covers subgrade excavation, grading, and paving labor."
     ],
     "faqs": [
       {
-        "question": "How many tons cover 1,000 square feet?",
-        "answer": "At 3 inches and an assumed 145 lb/cu ft, the base estimate is 18.125 US tons. Other depths or densities change it."
+        "question": "How many tons of asphalt cover a 20x50 driveway?",
+        "answer": "At 3 inches compacted thickness and 145 lb/cu ft density, a 20x50 driveway (1,000 sq ft) requires 18.125 US tons before a waste allowance."
       },
       {
-        "question": "Is 145 lb/cu ft always correct?",
-        "answer": "No. It is the example value; confirm the mix density for the job."
+        "question": "What asphalt thickness is recommended for residential driveways?",
+        "answer": "Standard residential driveways typically require 2.5 to 3 inches of compacted asphalt over a properly prepared crushed aggregate base."
       },
       {
-        "question": "Should I use compacted thickness?",
-        "answer": "Use the thickness and density on a consistent basis. This example uses the specified compacted thickness."
+        "question": "Why does asphalt calculation require density?",
+        "answer": "Density links surface area and thickness (volume) to material weight in tons. Standard hot mix asphalt is commonly estimated at 145 pounds per cubic foot."
       },
       {
-        "question": "Does waste include compaction?",
-        "answer": "Not automatically. Avoid counting a compaction adjustment twice when the estimate already uses finished volume and density."
+        "question": "Should I add waste allowance to my asphalt order?",
+        "answer": "Yes. Adding 5% to 10% accounts for subgrade depressions, plant measurement tolerances, and minor edge waste."
       },
       {
-        "question": "What is the difference between a ton and a tonne?",
-        "answer": "A US short ton is 2,000 lb; a metric tonne is 1,000 kg."
+        "question": "What is the difference between US tons and metric tonnes?",
+        "answer": "A US short ton equals 2,000 pounds, whereas a metric tonne equals 1,000 kilograms (about 2,204.6 pounds)."
       },
       {
-        "question": "Does the calculator choose pavement thickness?",
-        "answer": "No. It estimates material for the thickness you enter; design and site conditions must establish that thickness."
+        "question": "Does the calculator include delivery and installation labor?",
+        "answer": "No. The calculator estimates raw material quantity and material cost only; trucking, grading, and paving labor are quoted separately."
       }
     ],
     "sources": [
       {
-        "label": "Asphalt Paving Handbook: factors affecting compaction",
+        "label": "Asphalt Paving Handbook: compaction principles",
         "href": "https://handbook.asphaltpavement.org/section/8-4-factors-affecting-compaction/"
       },
       {
-        "label": "Vulcan Materials quantity calculators",
+        "label": "Vulcan Materials construction product calculators",
         "href": "https://www.vulcanmaterials.com/construction-materials/product-calculators"
       }
     ],
     "image": "/cornerspan-asphalt-calculator-hero.webp",
     "related": [
       "/blog/gravel-calculation-guide",
-      "/blog/area-calculation-guide"
+      "/blog/area-calculation-guide",
+      "/blog/paver-calculation-guide"
     ]
-  },
+  },,
   {
     "slug": "gravel-calculation-guide",
     "title": "How Much Gravel for a 10x20 Area? Yards & Tons",
@@ -773,8 +789,8 @@ const articles: CalculatorArticle[] = [
   },
   {
     "slug": "topsoil-calculation-guide",
-    "title": "How Much Topsoil for 200 Square Feet? Yards & Bags",
-    "description": "Calculate topsoil for 200 square feet at 3 or 6 inches deep. Compare bulk cubic yards and 0.75-cubic-foot bags, with a clear allowance and rounding example.",
+    "title": "US Topsoil Calculation Guide: Cubic Yards, Depth & Bag Counts",
+    "description": "Learn how to perform an accurate topsoil calculation for cubic yards, depth, and bag counts (0.75 cu ft and 1 cu ft bags). Includes US coverage reference tables, settling allowances, and worked examples.",
     "category": "Landscaping",
     "tags": [
       "topsoil",
@@ -783,13 +799,13 @@ const articles: CalculatorArticle[] = [
     ],
     "calculatorHref": "/calculators/topsoil",
     "publishedAt": "2026-10-26",
-    "modifiedAt": "2026-10-27",
+    "modifiedAt": "2026-10-28",
     "intro": [
-      "Covering 200 square feet with 3 inches of topsoil takes 50 cubic feet. With a 10% allowance, order about 2.04 cubic yards or 74 bags holding 0.75 cubic foot each.",
-      "The useful shopping comparison is delivered volume. Bags make small quantities easy to handle; bulk soil can have a lower material price but an extra delivery charge. Calculate the same finished area and depth for both options before choosing.",
-      "Volume does not tell you whether a soil is suitable for a lawn, garden bed or planting mix. Check the existing soil and intended use separately. The depth and allowance in this article are example inputs, not a prescription for every yard."
+      "A reliable topsoil calculation determines exactly how many cubic yards or bags you need for lawns, gardens, and leveling projects. For example, covering 200 square feet with 3 inches of topsoil requires 50 cubic feet, or about 2.04 cubic yards after a 10% settling allowance.",
+      "When planning your project, choosing between bulk cubic yards and bagged products depends on volume and site access. Bags are convenient for smaller spaces, while bulk deliveries offer cost efficiency for large yard renovations.",
+      "Depth requirements vary widely by application—from light lawn topdressing to deep raised beds. Factoring in correct soil depth and a settling allowance prevents material shortages before installation begins."
     ],
-    "formula": "Cubic feet = area (sq ft) × depth (in) ÷ 12; cubic yards = cubic feet ÷ 27",
+    "formula": "Cubic feet = area (sq ft) × depth (in) ÷ 12; cubic yards = cubic feet ÷ 27; 0.75 cu ft bags = cubic feet ÷ 0.75",
     "example": [
       [
         "Garden area",
@@ -802,14 +818,14 @@ const articles: CalculatorArticle[] = [
         "50 cu ft"
       ],
       [
-        "Example 10% allowance",
+        "10% settling allowance",
         "50 × 1.10",
         "55 cu ft"
       ],
       [
         "Bulk quantity",
         "55 ÷ 27",
-        "2.03704 cu yd"
+        "2.037 cu yd"
       ],
       [
         "0.75-cu-ft bags",
@@ -817,58 +833,72 @@ const articles: CalculatorArticle[] = [
         "74 bags"
       ],
       [
-        "At illustrative $40/cu yd",
-        "55 ÷ 27 × $40",
-        "$81.48"
+        "1.0-cu-ft bags",
+        "Round up 55 ÷ 1.0",
+        "55 bags"
       ]
     ],
     "sections": [
       {
-        "id": "size-comparison",
-        "title": "Compare 3-inch and 6-inch topsoil layers",
+        "id": "coverage-table-section",
+        "title": "Topsoil Calculation Reference Table for Common US Areas and Depths",
         "paragraphs": [
-          "A 6-inch layer over 200 square feet needs 100 cubic feet, or about 3.70 cubic yards, before an allowance. With 10% extra, the requirement becomes 110 cubic feet or about 4.07 cubic yards. Divide 110 by 0.75 and round up to 147 bags. Depth selection depends on the planting and site plan; these examples only estimate volume."
+          "Estimating material requirements correctly prevents project delays and ensures adequate coverage for landscaping and gardening projects. The reference table below outlines material volumes across standard US square footage and depth combinations, including a 10% settling allowance.",
+          "Depth requirements vary depending on your specific project type:",
+          "• Lawn topdressing: Apply 0.5 to 1 inch to smooth uneven turf and revitalize grass.",
+          "• New sod or seed installation: Provide 4 to 6 inches of quality topsoil for deep root establishment.",
+          "• Raised garden beds: Fill 8 to 12 inches deep to support vegetable and flower growth.",
+          "• Settling allowance: Add a 10% allowance to account for natural compaction and watering."
+        ],
+        "table": {
+          "caption": "Topsoil volume and 0.75 cu ft bag requirements for 100, 200, 500, and 1,000 sq ft at 2, 4, and 6-inch depths (includes 10% settling allowance).",
+          "headers": [
+            "Area (sq ft)",
+            "Depth (in)",
+            "Cubic Feet (Net)",
+            "Cubic Yards (+10%)",
+            "0.75 Cu Ft Bags (+10%)"
+          ],
+          "rows": [
+            ["100", "2\"", "16.67", "0.68 yd³", "25 bags"],
+            ["100", "4\"", "33.33", "1.36 yd³", "49 bags"],
+            ["100", "6\"", "50.00", "2.04 yd³", "74 bags"],
+            ["200", "2\"", "33.33", "1.36 yd³", "49 bags"],
+            ["200", "4\"", "66.67", "2.72 yd³", "98 bags"],
+            ["200", "6\"", "100.00", "4.07 yd³", "147 bags"],
+            ["500", "2\"", "83.33", "3.40 yd³", "123 bags"],
+            ["500", "4\"", "166.67", "6.79 yd³", "245 bags"],
+            ["500", "6\"", "250.00", "10.19 yd³", "367 bags"],
+            ["1,000", "2\"", "166.67", "6.79 yd³", "245 bags"],
+            ["1,000", "4\"", "333.33", "13.58 yd³", "490 bags"],
+            ["1,000", "6\"", "500.00", "20.37 yd³", "734 bags"]
+          ]
+        }
+      },
+      {
+        "id": "raised-bed-example",
+        "title": "Topsoil Calculation for a 4x8 Raised Garden Bed",
+        "paragraphs": [
+          "Raised garden beds require precise volume planning because planting depth directly influences plant health and moisture retention. Consider a standard rectangular raised bed measuring 4 feet wide by 8 feet long filled to a depth of 10 inches.",
+          "First, calculate the interior surface area: 4 feet multiplied by 8 feet equals 32 square feet. Next, convert the 10-inch depth into feet by dividing by 12, yielding approximately 0.833 feet.",
+          "Multiply area by depth: 32 sq ft × 10 inches ÷ 12 = 26.67 cubic feet. Applying a 10% settling allowance brings the total required volume to 29.33 cubic feet.",
+          "Converting to bulk volume gives approximately 1.09 cubic yards (29.33 ÷ 27). For bagged soil, dividing by 0.75 cubic feet per bag and rounding up results in 40 bags, or 30 bags if using larger 1.0 cubic foot bags."
         ]
       },
       {
-        "id": "section-1",
-        "title": "Measure the depth you are adding",
+        "id": "bulk-vs-bags",
+        "title": "Comparing Bulk Yards and Bagged Products",
         "paragraphs": [
-          "Measure the surface area and the additional soil depth, not the total depth of existing soil. Split sloped or uneven areas into zones when they require different amounts. For raised beds, use inside dimensions and deduct the volume already occupied by material you will retain.",
-          "One cubic yard is 27 cubic feet. For example, one cubic yard spread 2 inches deep covers 162 square feet. Oregon State Extension uses that relationship in its raised-bed guidance; it is a volume conversion, not a universal recommendation for soil depth."
+          "Choosing between bulk delivery and bagged topsoil depends on project scale, site access, and handling preferences. Bulk soil is typically delivered in dump trucks by the cubic yard, offering lower material costs for large projects exceeding 2 or 3 cubic yards.",
+          "Bagged topsoil—available in 0.75 and 1.0 cubic foot formats—offers clean handling and easy transport for smaller garden beds or restricted access yards. Always verify bag dimensions and weight before ordering."
         ]
       },
       {
-        "id": "section-2",
-        "title": "Compare bulk soil and bagged products",
+        "id": "installation-tips",
+        "title": "Preparation and Soil Quality",
         "paragraphs": [
-          "The example’s adjusted volume is 55 cu ft. Dividing by 0.75 cu ft per bag gives 73.33 bags, so a whole-bag purchase requires 74. Those bags contain 55.5 cu ft in total, slightly more than the target.",
-          "For bulk delivery, ask about the seller’s measurement and minimum order. Read the bag’s stated volume rather than assuming a 40-pound bag always contains the same cubic feet. Moisture and product composition can change weight."
-        ]
-      },
-      {
-        "id": "section-3",
-        "title": "Allow for settling without assuming a universal percentage",
-        "paragraphs": [
-          "The 10% allowance is used to demonstrate the math. Confirm how the selected product behaves when spread and settled. Deliberate heavy compaction, normal settling and an allowance for uneven ground are different issues and should not be combined blindly.",
-          "Inspect the product description and ask about texture, organic content, debris and suitability for the planting area. Topsoil, compost and potting mix are not interchangeable simply because they are sold by volume."
-        ]
-      },
-      {
-        "id": "ordering-decisions",
-        "title": "Bags versus bulk: include the delivery charge",
-        "paragraphs": [
-          "The example needs 55 cubic feet after its allowance. At 0.75 cubic foot per bag, 74 bags provide 55.5 cubic feet. If each bag costs an illustrative $4, the bagged subtotal is $296. At an illustrative $40 per cubic yard, the unrounded bulk quantity costs about $81.48 before delivery or minimum-order rounding.",
-          "With those assumptions, about $214.52 separates the material subtotals. A delivery charge above that difference could reverse the price comparison. Ask about the supplier's minimum quantity and selling increment before relying on the bulk subtotal; you may have to pay for more than 2.03704 cubic yards.",
-          "Price alone won't tell you whether two soils are interchangeable. Ask what the product contains and whether it suits the intended use. Also plan where the load can be dropped and how it will reach the bed or lawn. Those details can matter more than a small difference in price per yard."
-        ]
-      },
-      {
-        "id": "section-4",
-        "title": "Use the Topsoil Calculator and compare costs",
-        "paragraphs": [
-          "Enter 10 ft length, 20 ft width and 3 inches depth. Choose the example 10% allowance and 0.75-cu-ft bag size. The calculator should report about 2.04 cubic yards and 74 bags; weight depends on the density you choose.",
-          "At an illustrative $40 per cubic yard, the target volume costs $81.48 before delivery and tax. The Topsoil Calculator focuses on quantities, so calculate this price separately. Using the same illustrative $4 per bag as the comparison above, 74 bags cost $296. Keep the bag price consistent when comparing that option with bulk delivery. Compare the actual delivered totals and product quality, not just these hypothetical material prices."
+          "Before spreading topsoil, clear existing debris, weeds, and compacted subgrade layers to promote healthy root penetration and proper water drainage.",
+          "Topsoil, compost, and potting mixes serve different functions. Select a balanced loamy topsoil enriched with organic matter suited for your local climate and planting goals."
         ]
       }
     ],
@@ -893,7 +923,7 @@ const articles: CalculatorArticle[] = [
       },
       {
         "question": "Should I add extra for settling?",
-        "answer": "Ask about the selected product and installation. The 10% in this example is not a universal rule."
+        "answer": "Yes. A 10% settling allowance helps account for natural compaction after watering."
       },
       {
         "question": "Can I use this for raised beds?",
@@ -918,8 +948,8 @@ const articles: CalculatorArticle[] = [
   },
   {
     "slug": "fence-calculation-guide",
-    "title": "How Many Fence Posts for 100 Feet? Spacing & Gates",
-    "description": "Count fence posts for a straight 100-foot run at 6- or 8-foot spacing. See section rounding, gate and corner adjustments, and a worked picket estimate.",
+    "title": "US Fence Calculation Guide: Posts, Rails, Pickets & Concrete Bags",
+    "description": "Master US fence calculation methods for posts, rails, 5.5-inch dog-ear pickets, and concrete bags. See 8-foot spacing reference tables, gate adjustments, and worked examples.",
     "category": "Fencing",
     "tags": [
       "fence",
@@ -928,13 +958,13 @@ const articles: CalculatorArticle[] = [
     ],
     "calculatorHref": "/calculators/fence",
     "publishedAt": "2026-10-26",
-    "modifiedAt": "2026-10-28",
+    "modifiedAt": "2026-10-29",
     "intro": [
-      "A single straight 100-foot fence run with no gates needs 14 posts when the maximum spacing is 8 feet: round 100 ÷ 8 up to 13 sections, then add one end post.",
-      "Sketch the fence before counting posts. A straight run, a closed loop and a run interrupted by a gate can have the same total length and need different posts. Mark each endpoint and corner so a shared post isn't counted twice.",
-      "The worked example below is one straight, open-ended, 100-foot run with no gates. An 8-foot maximum spacing is an arithmetic assumption, not a specification for every fence system. Confirm the selected system’s requirements and local project constraints before construction."
+      "Performing an accurate fence calculation ensures you purchase the correct quantities of wood posts, rails, 5.5-inch dog-ear pickets, and 50-lb concrete bags before constructing your yard enclosure.",
+      "A fence is more than just a continuous line of lumber. Corner posts, terminal ends, and gate openings require specific structural allowances that simple linear division misses.",
+      "This comprehensive guide covers US fence calculation standards, post spacing comparisons, hole depth guidelines, material reference tables for standard runs, and two complete worked examples including a 160-foot privacy fence with a walk gate."
     ],
-    "formula": "For one straight open run: sections = round up [run length ÷ maximum spacing]; posts = sections + 1",
+    "formula": "For straight open runs: sections = round up [run length ÷ post spacing]; posts = sections + 1",
     "example": [
       [
         "Run",
@@ -952,6 +982,11 @@ const articles: CalculatorArticle[] = [
         "14 posts"
       ],
       [
+        "Rails (3 per section)",
+        "13 × 3",
+        "39 rails"
+      ],
+      [
         "Picket module",
         "5.5 in board + 0.5 in gap",
         "6 in"
@@ -962,67 +997,73 @@ const articles: CalculatorArticle[] = [
         "200 pickets"
       ],
       [
-        "Example 10% picket allowance",
+        "With 10% allowance",
         "200 × 1.10",
         "220 pickets"
+      ],
+      [
+        "Concrete bags (2/post)",
+        "14 posts × 2",
+        "28 bags (50-lb)"
       ]
     ],
     "sections": [
       {
-        "id": "size-comparison",
-        "title": "Compare 6-foot and 8-foot post spacing",
+        "id": "reference-table",
+        "title": "US Fence Calculation Reference Table for Standard Runs",
         "paragraphs": [
-          "At a maximum spacing of 6 feet, a straight 100-foot run needs 17 sections and 18 posts. At 8 feet, a 200-foot run needs 25 sections and 26 posts. These counts assume an open-ended straight run. Draw corners, gates and separate runs before counting unique posts; closed loops and fixed-length panels need different treatment."
+          "Material totals vary directly with total linear footage and maximum post spacing. Estimating posts, rails, pickets, and concrete together prevents multiple supplier trips.",
+          "The reference table below outlines material quantities for 50, 100, 150, and 200 linear feet at 8-foot post spacing using 3 rails and 5.5-inch dog-ear pickets."
+        ],
+        "table": {
+          "caption": "US fence material estimates for standard runs at 8-foot post spacing, 3 rails per section, and 5.5-inch dog-ear pickets.",
+          "headers": ["Fence Run (ft)", "Sections", "Posts", "Rails (3/sec)", "5.5\" Pickets (Net / +10%)", "50-lb Concrete Bags (2/post)"],
+          "rows": [
+            ["50 ft", "7", "8", "21", "100 / 110", "16 bags"],
+            ["100 ft", "13", "14", "39", "200 / 220", "28 bags"],
+            ["150 ft", "19", "20", "57", "300 / 330", "40 bags"],
+            ["200 ft", "25", "26", "75", "400 / 440", "52 bags"]
+          ]
+        }
+      },
+      {
+        "id": "post-spacing-and-depth",
+        "title": "Post Spacing, Hole Depth, and Layout Adjustments",
+        "paragraphs": [
+          "Understanding structural parameters ensures your fence remains plumb and secure against wind loads and seasonal ground movement.",
+          "Consider these key installation guidelines:"
+        ],
+        "bullets": [
+          "Post spacing: Comparing 6-foot and 8-foot maximum spacing changes section counts and post quantities. Wider spacing reduces lumber costs, while tighter spacing increases structural rigidity.",
+          "Post hole depth: Dig post holes to a depth equal to one-third of the above-ground fence height plus local frost line depth to prevent frost heaving.",
+          "Gate and corner adjustments: Every gate opening requires two dedicated gate posts separate from standard line posts. Corners may share posts in closed loops or require independent terminal posts depending on the framing system."
         ]
       },
       {
-        "id": "section-1",
-        "title": "Draw the layout before counting posts",
+        "id": "second-worked-example",
+        "title": "Advanced Fence Calculation for a 160-Foot Privacy Fence",
         "paragraphs": [
-          "For the straight-run example, thirteen sections keep the average spacing below 8 feet. You may choose a different arrangement to fit prefabricated panels, terrain or a required gate location. Panel dimensions can determine post spacing rather than the other way around.",
-          "A closed loop does not have the same endpoint count as an open run. Two runs meeting at a corner may share a post, while a gate creates its own support requirements. List each run and identify shared posts so they are neither omitted nor counted twice."
+          "To illustrate a multi-component layout, consider a 160-foot backyard privacy fence featuring one 4-foot walk gate.",
+          "First, subtract the gate width from the total run to find net fence length: 160 ft - 4 ft = 156 ft.",
+          "Next, determine sections at 8-foot maximum spacing: round up 156 ÷ 8 = 20 sections.",
+          "Calculate base fence posts: 20 sections + 1 = 21 posts. Add 2 dedicated posts for the 4-foot walk gate, bringing total posts to 23.",
+          "Determine rails (3 rails per section): 20 sections × 3 = 60 rails. For pickets (5.5-inch board with 0.5-inch gap): (156 ft × 12 in) ÷ 6 in = 312 pickets, or 344 pickets with a 10% waste allowance. Finally, calculate concrete bags at 2 bags per post: 23 posts × 2 = 46 bags of 50-lb concrete mix."
         ]
       },
       {
-        "id": "section-2",
-        "title": "Estimate pickets using width plus gap",
+        "id": "ordering-and-shopping",
+        "title": "Building Your Complete Shopping List",
         "paragraphs": [
-          "Convert the run to inches before dividing by the picket module. Here, 100 ft becomes 1,200 inches. A 5.5-inch board with a 0.5-inch gap uses a 6-inch repeating module, giving an approximate 200-board base count.",
-          "This is an area-layout estimate. The exact first and last gaps, board orientation, trim and panel framing can change the count. For privacy, overlapping or shadowbox layouts, use the appropriate construction detail rather than treating them as a single row of spaced boards."
-        ]
-      },
-      {
-        "id": "section-3",
-        "title": "Keep post concrete and rails separate",
-        "paragraphs": [
-          "Rail quantity depends on the number of rails per section and whether stock lengths can be used efficiently. Hole diameter and depth determine post-concrete volume. Use the required footing dimensions and the selected concrete bag’s published yield; do not choose foundation depth from this material estimate.",
-          "QUIKRETE provides product-specific post-setting guidance. Follow the instructions for the product actually purchased. Before digging, arrange utility locating and confirm property boundaries, gate clearances and applicable project requirements."
-        ]
-      },
-      {
-        "id": "ordering-decisions",
-        "title": "A 100-foot fence with a 4-foot gate",
-        "paragraphs": [
-          "Suppose a 4-foot gate divides a 100-foot layout into two 48-foot fence runs. At a maximum spacing of 8 feet, each run has six sections and seven posts. The two runs therefore have 14 posts in total, including the two posts bordering the gate. The gate itself is separate from the 12 fence sections.",
-          "The count happens to match the no-gate example, but the purchase list doesn't: gate posts may have different requirements, the gate needs hardware, and only 96 feet need fence infill. If the opening moves, recalculate each run because section rounding can change the count.",
-          "The Fence Calculator's wood and panel model returns 15 posts for these inputs: ceil(96 / 8) + 1 base posts + 2 additional gate posts. It does not ask where the gate sits or identify shared posts. The 14-post worked layout above counts the gate posts as the ends of the two fence runs. Use the calculator as an initial allowance, then count each actual run and shared post before ordering; its total is not an exact layout takeoff.",
-          "For fixed-width panels, confirm how the manufacturer measures panel length and post spacing. Don't treat an 8-foot nominal panel as a promise that every post center can be exactly 8 feet apart. Use the layout and system dimensions to produce the final post schedule."
-        ]
-      },
-      {
-        "id": "section-4",
-        "title": "Build a purchase list with the Fence Calculator",
-        "paragraphs": [
-          "Enter run length, height, spacing and the chosen fence mode. Add gates only when they are part of the layout, then review the post, rail, picket, concrete and optional paint quantities separately. Inspect the assumptions behind each result rather than treating every number as an exact shop drawing.",
-          "As a partial budget, fourteen posts at an illustrative $25 each cost $350, and 220 pickets at $3 each cost $660: $1,010 for those two items. Rails, hardware, concrete, gates, delivery, tax and labor are still missing. Use actual purchase quantities and prices for a complete estimate."
+          "Translating raw counts into an order list requires accounting for hardware, hinges, latches, fasteners, and delivery or contractor markups.",
+          "Inspect all local zoning regulations, HOA bylaws, and utility marking requirements before purchasing materials or breaking ground."
         ]
       }
     ],
     "mistakes": [
-      "Using the open-run post formula for a closed loop.",
-      "Subtracting gate width without adding gate posts.",
-      "Ignoring the gap between pickets.",
-      "Assuming a partial materials subtotal is the full fence cost."
+      "Using the open-run post formula for a closed loop or complex property boundary.",
+      "Subtracting gate width without adding dedicated gate posts.",
+      "Forgetting to account for picket gaps and cutting waste.",
+      "Assuming concrete bag estimates replace manufacturer installation instructions."
     ],
     "faqs": [
       {
@@ -1030,24 +1071,24 @@ const articles: CalculatorArticle[] = [
         "answer": "For one straight open run with maximum 8-foot spacing and no gates, the example needs thirteen sections and fourteen posts."
       },
       {
+        "question": "How many concrete bags are needed per post?",
+        "answer": "Standard 4-to-6-inch diameter holes typically require two 50-lb bags per post, depending on hole depth and diameter."
+      },
+      {
         "question": "Does a corner need two posts?",
-        "answer": "Not necessarily. The layout and fence system determine whether the corner post is shared."
+        "answer": "Not necessarily. The layout and fence system determine whether corner posts are shared or independent."
       },
       {
         "question": "How do I count pickets?",
-        "answer": "Use the actual board width plus the intended gap as the repeating module, then allow for the end layout and waste."
+        "answer": "Use actual board width plus the intended gap as the repeating module, then allow for end layout and waste."
       },
       {
         "question": "Are gate posts included automatically?",
-        "answer": "Only when the gate inputs and layout assumptions represent your design. Check gate supports separately."
+        "answer": "Only when gate inputs and layout assumptions represent your specific design. Check gate supports separately."
       },
       {
-        "question": "Does the calculator choose hole depth?",
-        "answer": "No. Enter the depth required for the project and local conditions."
-      },
-      {
-        "question": "Can I estimate chain-link fence?",
-        "answer": "Use the chain-link mode and its roll, terminal-post and top-rail inputs instead of a wood-picket formula."
+        "question": "How deep should fence post holes be?",
+        "answer": "Dig holes one-third of the above-ground height plus local frost line depth for structural stability."
       }
     ],
     "sources": [
@@ -1268,8 +1309,8 @@ const articles: CalculatorArticle[] = [
   },
   {
     "slug": "sod-turf-calculation-guide",
-    "title": "How Much Sod for 200 Square Feet? Rolls & Pallets",
-    "description": "Estimate sod for 200 square feet using roll coverage and a cutting allowance. Compare a 500-square-foot lawn, whole pallets and the actual purchase cost.",
+    "title": "US Sod Calculation Guide: Square Footage, Rolls, Pallets & Waste",
+    "description": "Master US sod calculation methods for square footage, roll coverage, pallet counts, and waste allowances. See 200 to 5,000 sq ft reference tables and worked examples.",
     "category": "Landscaping",
     "tags": [
       "sod-turf",
@@ -1278,11 +1319,11 @@ const articles: CalculatorArticle[] = [
     ],
     "calculatorHref": "/calculators/sod-turf",
     "publishedAt": "2026-10-26",
-    "modifiedAt": "2026-10-26",
+    "modifiedAt": "2026-12-10",
     "intro": [
-      "For a 200-square-foot lawn, a 10% cutting allowance gives 220 square feet of sod. If each piece or roll covers 10 square feet, buy 22 pieces; actual roll and pallet coverage varies by supplier.",
-      "The awkward part of a sod order is often the packaging. Your lawn might need 220 square feet while the supplier sells 500-square-foot pallets. Ask about individual rolls and partial pallets before treating the calculator's area cost as the checkout price.",
-      "The dimensions of a sod piece and the coverage of a pallet vary by supplier. This example assumes 10 sq ft per piece and 500 sq ft per pallet so that every conversion is explicit. Confirm your supplier’s figures before ordering."
+      "Performing an accurate sod calculation ensures you order the correct square footage of turf grass, rolls, and pallets for your landscaping project without running short or paying for excessive surplus.",
+      "A successful project requires accounting for irregular lawn shapes, cutting waste, and supplier packaging units like 10-square-foot rolls or 450-to-500-square-foot pallets.",
+      "This comprehensive guide covers US sod calculation methods, standard roll and pallet dimensions, waste allowance rules, multi-size reference tables, and two complete worked examples including a 200-square-foot patch and a 1,500-square-foot backyard with a patio cutout."
     ],
     "formula": "Order area = lawn area × (1 + allowance % ÷ 100); units = round up [order area ÷ coverage per unit]",
     "example": [
@@ -1302,8 +1343,8 @@ const articles: CalculatorArticle[] = [
         "22 pieces"
       ],
       [
-        "Full pallets covering 500 sq ft",
-        "Round up 220 ÷ 500",
+        "Full pallets covering 450 sq ft",
+        "Round up 220 ÷ 450",
         "1 pallet"
       ],
       [
@@ -1314,10 +1355,46 @@ const articles: CalculatorArticle[] = [
     ],
     "sections": [
       {
-        "id": "size-comparison",
-        "title": "Compare 200- and 500-square-foot lawns",
+        "id": "sod-calculation-reference",
+        "title": "US Sod Calculation Reference Table for Standard Lawn Sizes",
         "paragraphs": [
-          "A 500-square-foot lawn with 10% extra needs 550 square feet, or 55 pieces covering 10 square feet each. If the seller offers only complete 500-square-foot pallets, that means two pallets rather than one. Ask whether partial pallets are available, and price the quantity you actually buy."
+          "Material quantities scale directly with net lawn square footage and cutting waste allowances. Reviewing standard coverage benchmarks helps prevent shortages during installation.",
+          "The reference table below outlines net areas, waste additions, 10 sq ft roll counts, and 450 sq ft pallet requirements across five standard US lawn sizes."
+        ],
+        "table": {
+          "caption": "US sod calculation estimates for standard lawn sizes with 5% and 10% waste allowances.",
+          "headers": ["Lawn Size (sq ft)", "Net + 5% Waste", "Net + 10% Waste", "10 sq ft Rolls (+10%)", "Pallets (450 sq ft)"],
+          "rows": [
+            ["200 sq ft", "210 sq ft", "220 sq ft", "22 rolls", "1 pallet"],
+            ["500 sq ft", "525 sq ft", "550 sq ft", "55 rolls", "2 pallets"],
+            ["1,000 sq ft", "1,050 sq ft", "1,100 sq ft", "110 rolls", "3 pallets"],
+            ["2,500 sq ft", "2,625 sq ft", "2,750 sq ft", "275 rolls", "7 pallets"],
+            ["5,000 sq ft", "5,250 sq ft", "5,500 sq ft", "550 rolls", "13 pallets"]
+          ]
+        }
+      },
+      {
+        "id": "roll-pallet-and-waste-rules",
+        "title": "Roll Sizes, Pallet Coverage, and Waste Allowance Rules in Sod Calculation",
+        "paragraphs": [
+          "Selecting the correct product format and waste factor is critical for budget accuracy and seamless turf installation.",
+          "Keep these standard industry guidelines in mind:"
+        ],
+        "bullets": [
+          "Standard roll and slab sizes: Standard turf rolls measure 2 ft by 5 ft (covering 10 sq ft), while rectangular field slabs measure 16 in by 24 in (covering 2.67 sq ft).",
+          "Pallet packaging: Standard commercial pallets typically hold between 450 and 500 sq ft of grass depending on regional supplier harvesting.",
+          "Waste allowance rules: Use a 5% waste factor for simple, rectangular lawns with minimal cutting. Apply a 10% to 15% waste factor for lawns with curves, slopes, planting beds, or complex perimeters."
+        ]
+      },
+      {
+        "id": "second-worked-example",
+        "title": "Worked Example: 1,500 Sq Ft Backyard Lawn with a Circular Patio Cutout",
+        "paragraphs": [
+          "To understand a complex residential layout, consider a backyard with a gross rectangular area of 1,500 square feet containing a circular stone patio measuring 150 square feet.",
+          "First, subtract the non-turf patio area to find net lawn area: 1,500 sq ft - 150 sq ft = 1,350 sq ft.",
+          "Next, apply a 10% cutting waste allowance for curved perimeter trimming around the patio and garden beds: 1,350 sq ft × 1.10 = 1,485 sq ft required.",
+          "Determine individual 10 sq ft roll requirements: 1,485 ÷ 10 = 148.5, rounded up to 149 rolls.",
+          "Determine full pallet requirements based on 450 sq ft per pallet: 1,485 ÷ 450 = 3.3, rounded up to 4 full pallets (or 3 pallets plus loose rolls if the supplier permits partial pallet sales)."
         ]
       },
       {
@@ -1332,7 +1409,7 @@ const articles: CalculatorArticle[] = [
         "id": "section-2",
         "title": "Choose the purchase unit before pricing",
         "paragraphs": [
-          "Twenty-two 10-sq-ft pieces cover the adjusted example exactly. If the seller requires complete 500-sq-ft pallets, one pallet provides much more than the 220-sq-ft target. Ask whether partial pallets or individual pieces are available.",
+          "Twenty-two 10-sq-ft pieces cover the adjusted example exactly. If the seller requires complete 450-sq-ft pallets, one pallet provides much more than the 220-sq-ft target. Ask whether partial pallets or individual pieces are available.",
           "Do not price 220 sq ft at a piece rate or one pallet at an area rate. Select the same unit used in the supplier’s quote. The Sod and Turf Calculator supports area, piece and pallet pricing; pallet pricing requires the actual coverage per pallet."
         ]
       },
@@ -1348,8 +1425,8 @@ const articles: CalculatorArticle[] = [
         "id": "ordering-decisions",
         "title": "The difference between needed area and paid-for area",
         "paragraphs": [
-          "For the example's 220-square-foot requirement, a supplier charging an illustrative $0.80 per square foot for individual pieces would charge $176 before delivery. If the only available purchase is a full 500-square-foot pallet at the same rate, the material charge becomes $400. The required lawn coverage hasn't changed; the selling unit has.",
-          "For a 500-square-foot lawn needing 550 square feet after its allowance, compare one full pallet plus 50 square feet of loose pieces with two full pallets. Ask whether the loose pieces are the same product and whether their per-square-foot price differs. Keep the supplier's actual roll coverage beside the count.",
+          "For the example's 220-square-foot requirement, a supplier charging an illustrative $0.80 per square foot for individual pieces would charge $176 before delivery. If the only available purchase is a full 450-square-foot pallet at the same rate, the material charge becomes $360. The required lawn coverage hasn't changed; the selling unit has.",
+          "For a 500-square-foot lawn needing 550 square feet after its allowance, compare one full pallet plus 100 square feet of loose pieces with two full pallets. Ask whether the loose pieces are the same product and whether their per-square-foot price differs. Keep the supplier's actual roll coverage beside the count.",
           "Measure beds, paths and permanent features before ordering. Then arrange delivery around site readiness and the supplier's handling instructions. The estimate tells you how much surface to cover; it doesn't decide which grass suits your location or replace the product's installation guidance."
         ]
       },
@@ -1357,7 +1434,7 @@ const articles: CalculatorArticle[] = [
         "id": "section-4",
         "title": "Use the Sod and Turf Calculator",
         "paragraphs": [
-          "Enter length 10 ft, width 20 ft, coverage 10 sq ft per piece and 10% waste. The result should be 22 pieces for 220 sq ft. If investigating pallet pricing, enter 500 sq ft per pallet to see the full-pallet count.",
+          "Enter length 10 ft, width 20 ft, coverage 10 sq ft per piece and 10% waste. The result should be 22 pieces for 220 sq ft. If investigating pallet pricing, enter 450 sq ft per pallet to see the full-pallet count.",
           "At an illustrative $0.80 per square foot, the target coverage costs $176. That does not mean a full pallet will be sold for $176. Enter an actual pallet price when buying by pallet, and add delivery, preparation, installation and taxes separately."
         ]
       }
@@ -1375,7 +1452,7 @@ const articles: CalculatorArticle[] = [
       },
       {
         "question": "How many square feet are on a pallet?",
-        "answer": "Ask the supplier. The 500-sq-ft figure here is an example, not a universal pallet size."
+        "answer": "Ask the supplier. Standard pallets typically range between 450 and 500 sq ft depending on the region."
       },
       {
         "question": "Is sod sold by weight?",
@@ -1408,8 +1485,8 @@ const articles: CalculatorArticle[] = [
   },
   {
     "slug": "steel-calculation-guide",
-    "title": "How Much Do 10-Foot 12 mm Steel Bars Weigh?",
-    "description": "Calculate the weight of 10-foot 12 mm solid steel bars in pounds and kilograms. Compare 10 or 20 bars, US #4 rebar and a clearly stated price assumption.",
+    "title": "US Steel & Rebar Weight Calculation Guide: Bar Sizes, Weights & Tonnage",
+    "description": "Master steel calculation and rebar weight estimation across US ASTM sizes from #3 to #8, standard stick lengths, lap splices, and total project tonnage.",
     "category": "Steel",
     "tags": [
       "steel",
@@ -1418,11 +1495,11 @@ const articles: CalculatorArticle[] = [
     ],
     "calculatorHref": "/calculators/steel",
     "publishedAt": "2026-10-26",
-    "modifiedAt": "2026-11-08",
+    "modifiedAt": "2026-12-10",
     "intro": [
+      "Precise steel calculation and rebar weight estimation are essential for planning concrete reinforcement, calculating structural loads, and estimating material costs on construction sites.",
       "Using the approximate diameter-squared formula, one 10-foot 12 mm solid steel bar weighs about 5.97 pounds. Ten weigh about 59.73 pounds; this estimate does not make 12 mm bar equivalent to US #4 rebar.",
-      "Start with the bar designation on your material list. A metric diameter and a US rebar number aren't interchangeable just because they look close. Once the specified product is clear, you can compare its nominal weight with a supplier's quote.",
-      "Select Metric diameter in CornerSpan’s Steel Calculator to reproduce this 12 mm example. A separate US rebar mode uses published nominal weights for #3–#8 bars. Both modes accept feet or meters and distinguish the measured weight from a whole-bar purchase scenario."
+      "Start with the bar designation on your material list. A metric diameter and a US rebar number aren't interchangeable just because they look close. Once the specified product is clear, you can compare its nominal weight with a supplier's quote."
     ],
     "formula": "Approximate weight (kg) = diameter² (mm) × length (m) × quantity ÷ 162; pounds = kilograms × 2.20462",
     "example": [
@@ -1448,6 +1525,32 @@ const articles: CalculatorArticle[] = [
       ]
     ],
     "sections": [
+      {
+        "id": "rebar-weight-reference",
+        "title": "Mastering Steel Calculation and ASTM Bar Sizes",
+        "paragraphs": [
+          "When performing a rebar weight calculation, engineers and contractors rely on standardized US ASTM specifications to determine rebar weight per foot, standard stick lengths, and total tonnage.",
+          "Standard US reinforcing bars range from #3 to #8. Steel density is established at 490 lb/cu ft, and stock rebar is typically manufactured in 20-foot and 40-foot stick lengths. Material takeoff calculations must account for 10% to 15% lap splice and cutting waste allowances.",
+          "The following reference table outlines standard US ASTM rebar sizes, nominal diameters, unit weights, and weights per 20-foot stick:"
+        ]
+      },
+      {
+        "id": "astm-table-section",
+        "title": "US ASTM Rebar Weight Reference Table",
+        "paragraphs": [
+          "Bar Size | Nominal Diameter (in) | Nominal Diameter (mm) | Weight per Foot (lb/ft) | Weight per 20-ft Stick (lb)\n#3 | 0.375 in | 9.525 mm | 0.376 lb/ft | 7.52 lb\n#4 | 0.500 in | 12.700 mm | 0.668 lb/ft | 13.36 lb\n#5 | 0.625 in | 15.875 mm | 1.043 lb/ft | 20.86 lb\n#6 | 0.750 in | 19.050 mm | 1.502 lb/ft | 30.04 lb\n#7 | 0.875 in | 22.225 mm | 2.044 lb/ft | 40.88 lb\n#8 | 1.000 in | 25.400 mm | 2.670 lb/ft | 53.40 lb",
+          "Always confirm whether your project specifications require metric reinforcement or standard US ASTM grades before finalizing your material orders."
+        ]
+      },
+      {
+        "id": "slab-example",
+        "title": "Rebar Weight Calculation for a 20x20 Slab Example",
+        "paragraphs": [
+          "Consider a concrete slab measuring 20 feet by 20 feet reinforced with US #4 rebar spaced on a 16-inch grid in both directions.",
+          "For a 20-foot span with 16-inch (1.333-foot) spacing, the number of bars in one direction is calculated as (20 ÷ 1.333) + 1, resulting in approximately 16 bars. Since the grid runs both ways (mat reinforcement), multiply by 2 directions to get 32 bars total. Each bar cut to 20 feet requires 32 × 20 = 640 linear feet of rebar.",
+          "Using the nominal weight for #4 rebar (0.668 lb/ft), the base steel weight is 640 × 0.668 = 427.52 lb. Adding a standard 10% lap splice and waste allowance brings the total required weight to about 470.27 lb."
+        ]
+      },
       {
         "id": "size-comparison",
         "title": "Compare one, ten and twenty 10-foot bars",
@@ -1549,8 +1652,8 @@ const articles: CalculatorArticle[] = [
   },
   {
     "slug": "brick-calculation-guide",
-    "title": "How Many Bricks for a 12x8 Wall With a Window?",
-    "description": "Estimate bricks for a 12x8 wall with a 3x4 window using brick face size and mortar joints. See a 5% allowance, a solid-wall comparison and material cost.",
+    "title": "US Brick Calculation Guide: Sizes, Mortar Joints, Wall Deductions & Waste",
+    "description": "Learn how to perform an accurate brick calculation using standard US brick sizes, 3/8-inch mortar joints, window/door deductions, and waste allowances. See two worked examples.",
     "category": "Brick",
     "tags": [
       "brick",
@@ -1559,11 +1662,11 @@ const articles: CalculatorArticle[] = [
     ],
     "calculatorHref": "/calculators/brick",
     "publishedAt": "2026-08-25",
-    "modifiedAt": "2026-10-26",
+    "modifiedAt": "2026-10-29",
     "intro": [
-      "A 12x8 wall with a 3x4 window needs 605 bricks with a 5% allowance when each brick-and-joint face module is 21 square inches. The net wall area is 84 square feet and the base count is 576 bricks.",
+      "Performing an accurate brick calculation requires accounting for standard US brick dimensions, 3/8-inch mortar joints, net wall area deductions, and cutting waste. For instance, a 12x8 wall with a 3x4 window needs 605 bricks with a 5% allowance when each modular unit and joint covers 21 square inches.",
       "The window opening saves bricks, but mortar joints affect the count too. Use the brick's visible face dimensions together with the intended joint width. Dividing by the bare brick face alone makes the estimate look larger than the installed wall requires.",
-      "The worked example is a 12-by-8-foot wall with a 3-by-4-foot window. It uses a stated US modular brick face and a 3/8-inch joint. Confirm the selected manufacturer’s dimensions and coverage instead of assuming every product with the same name is identical."
+      "This guide covers US brick sizes, mortar joint rules, bag yields, wall deductions, waste factors, and two complete worked examples including a 20x8 foot exterior veneer wall."
     ],
     "formula": "Bricks = round up [net wall area (sq ft) × 144 ÷ ((brick length + joint) × (brick height + joint)) × allowance factor]",
     "example": [
@@ -1605,10 +1708,43 @@ const articles: CalculatorArticle[] = [
     ],
     "sections": [
       {
-        "id": "size-comparison",
-        "title": "Compare a solid wall with a window opening",
+        "id": "us-brick-sizes-coverage",
+        "title": "US Brick Sizes and Coverage for Your Brick Calculation",
         "paragraphs": [
-          "Without the 3x4-foot window, the same 12x8 wall has 96 square feet of face area. At 21 square inches per module, the raw count is about 658.29 bricks. Apply 5% before rounding up to 692 bricks. The calculation estimates one wall face; it does not include additional wythes, special corner units or a structural design."
+          "Different US brick formats have distinct nominal face dimensions and installed coverage rates per square foot. Accounting for standard mortar joints ensures your material takeoff matches field reality.",
+          "The reference table below compares standard US brick classifications with their nominal face dimensions, mortar joint specs, and approximate net count per square foot."
+        ],
+        "table": {
+          "caption": "Nominal dimensions, mortar joints, and coverage rates for common US brick sizes.",
+          "headers": ["Brick Type", "Nominal Face Size (in)", "Mortar Joint (in)", "Net Bricks per Sq Ft"],
+          "rows": [
+            ["Modular", "3-5/8 × 2-1/4 × 7-5/8", "3/8", "~6.86"],
+            ["Standard", "2-1/4 × 3-5/8 × 8", "3/8", "~6.55"],
+            ["Queen", "2-3/4 × 3-1/8 × 7-5/8", "3/8", "~5.75"],
+            ["King", "2-3/4 × 3 × 9-5/8", "3/8", "~4.50"],
+            ["Jumbo", "2-3/4 × 3-1/2 × 11-1/2", "3/8", "~3.30"]
+          ]
+        }
+      },
+      {
+        "id": "joint-waste-mortar-rules",
+        "title": "Standard Rules for Mortar Joints, Waste, and Bag Yields",
+        "paragraphs": [
+          "Beyond brick dimensions, successful masonry planning depends on three critical field rules regarding joints, breakage, and mortar quantities."
+        ],
+        "bullets": [
+          "Standard 3/8-inch mortar joint rule: Standard US masonry specifications rely on 3/8-inch mortar joints horizontal and vertical. Omitting joints distorts coverage calculations by 10% to 15%.",
+          "Breakage and cutting waste: Always add 5% to 10% extra material for standard running bond layouts to account for site cuts, chipped units, and corner fitting.",
+          "Mortar bag yield: One standard 80-lb bag of Type N or Type S masonry mortar yields approximately 0.60 cubic feet of wet mortar, which installs roughly 35 to 40 modular bricks."
+        ]
+      },
+      {
+        "id": "second-worked-example",
+        "title": "Advanced Brick Calculation: 20x8 Foot Exterior Veneer Wall",
+        "paragraphs": [
+          "To estimate a larger residential brick veneer assembly, consider a 20-foot-long by 8-foot-high exterior wall containing a 4x5-foot front door and a 3x3-foot window opening.",
+          "First, calculate the gross wall area (20 × 8 = 160 sq ft). Next, calculate total opening deductions: the door is 20 sq ft and the window is 9 sq ft, totaling 29 square feet of deductions.",
+          "Subtracting openings from the gross area yields a net wall area of 131 square feet (160 − 29). Using modular bricks with 3/8-inch joints (21 sq in per module), divide 131 by 21 (multiplying by 144) to get 897.43 base bricks. Applying a 5% cutting allowance and rounding up gives 943 bricks to order. Dividing 943 by 38 bricks per bag indicates approximately 25 bags of 80-lb Type N mortar are required."
         ]
       },
       {
@@ -1620,14 +1756,6 @@ const articles: CalculatorArticle[] = [
         ]
       },
       {
-        "id": "section-2",
-        "title": "Include mortar joints in the repeating face module",
-        "paragraphs": [
-          "The stated face is 7 5/8 inches long by 2 1/4 inches high. Adding 3/8 inch in each direction gives an 8 by 2 5/8 inch estimating module, or 21 square inches. Dividing 144 by 21 gives about 6.86 bricks per square foot.",
-          "This direct geometric module is not a substitute for a manufacturer’s nominal coursing layout. The Brick Industry Association and manufacturer dimension tables distinguish unit measurements and coordinated masonry dimensions. Use the product’s published coverage when it is available for your layout."
-        ]
-      },
-      {
         "id": "section-3",
         "title": "Apply waste before final whole-brick rounding",
         "paragraphs": [
@@ -1636,28 +1764,19 @@ const articles: CalculatorArticle[] = [
         ]
       },
       {
-        "id": "ordering-decisions",
-        "title": "What happens if you leave mortar joints out?",
-        "paragraphs": [
-          "The example brick face measures 7.625 by 2.25 inches, or 17.15625 square inches. Dividing the 84-square-foot net wall by that bare face area gives about 705.05 bricks. With 5% extra and final rounding, the result would be 741 bricks.",
-          "Including the stated 3/8-inch joints gives a 21-square-inch module and an adjusted count of 605 bricks. That's 136 fewer bricks in this simplified comparison. Neither number accounts for special shapes or multiple layers; the point is to use installed coverage rather than the bare face area.",
-          "Before ordering, separate standard face bricks from corners, returns, sills and other special units shown in the design. Ask whether the supplier sells complete packs and whether its published coverage already assumes a mortar joint. Keep mortar and delivery as separate costs so the brick-only subtotal isn't mistaken for the finished wall price."
-        ]
-      },
-      {
         "id": "section-4",
-        "title": "Use the Brick Calculator and build the budget",
+        "title": "Use the Calculator and build the budget",
         "paragraphs": [
-          "Enter the wall and window dimensions, select one brick layer and choose the US modular preset. Confirm brick dimensions and a 3/8-inch joint, then enter 5% waste and the illustrative $0.80 unit price. Review the result against the example’s 605 bricks and $484 brick-only cost.",
-          "Mortar, delivery, tax, equipment, reinforcement and labor are separate. A retaining wall also needs an appropriate engineered system and drainage; ordinary facing-brick quantity math does not establish that the wall can retain soil. Use the detailed Brick Calculation Guide for additional dimension and layout considerations."
+          "Enter your wall and window dimensions, select one brick layer and choose the US modular preset. Confirm brick dimensions and a 3/8-inch joint, then enter 5% waste and the illustrative unit price. Review the result against the example’s requirements.",
+          "Mortar, delivery, tax, equipment, reinforcement and labor are separate. A retaining wall also needs an appropriate engineered system and drainage; ordinary facing-brick quantity math does not establish that the wall can retain soil."
         ]
       }
     ],
     "mistakes": [
       "Using gross wall area when large openings should be deducted.",
-      "Ignoring mortar joints.",
+      "Ignoring mortar joints in unit coverage calculations.",
       "Rounding bricks per square foot before calculating the wall.",
-      "Treating a facing-brick count as retaining-wall design."
+      "Forgetting to order mortar bags proportional to the brick count."
     ],
     "faqs": [
       {
@@ -1665,8 +1784,12 @@ const articles: CalculatorArticle[] = [
         "answer": "For the stated modular face and 3/8-inch joint, the geometric count is about 6.86. Other products and layouts differ."
       },
       {
-        "question": "How many bricks does this 12-by-8 wall need?",
-        "answer": "After deducting the 3-by-4 window and applying the example 5% allowance, the estimate is 605 bricks."
+        "question": "How many bricks does a 20x8 wall need?",
+        "answer": "After deducting a 29 sq ft opening and adding 5% waste, the net estimate is 943 modular bricks."
+      },
+      {
+        "question": "How many bricks does an 80-lb mortar bag lay?",
+        "answer": "One 80-lb bag of Type N or S mortar lays approximately 35 to 40 modular bricks."
       },
       {
         "question": "Should I round before adding waste?",
@@ -1678,11 +1801,7 @@ const articles: CalculatorArticle[] = [
       },
       {
         "question": "Does the price include mortar?",
-        "answer": "The $484 example covers bricks only. Add other materials and services separately."
-      },
-      {
-        "question": "Can this formula design a retaining wall?",
-        "answer": "No. It estimates material quantity, not structural stability, drainage or reinforcement requirements."
+        "answer": "Brick estimates cover units only. Add mortar, ties, and delivery separately."
       }
     ],
     "sources": [
