@@ -645,7 +645,7 @@ const articles: CalculatorArticle[] = [
       "/blog/area-calculation-guide",
       "/blog/paver-calculation-guide"
     ]
-  },,
+  },
   {
     "slug": "gravel-calculation-guide",
     "title": "How Much Gravel for a 10x20 Area? Yards & Tons",
