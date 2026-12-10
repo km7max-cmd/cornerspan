@@ -7,62 +7,62 @@ const faqs = [
   {
     question: "How is concrete volume calculated?",
     answer:
-      "Concrete volume is calculated by multiplying length × width × depth. This calculator converts the entered dimensions to meters internally and displays the result in cubic yards, cubic feet and cubic meters.",
+      "Concrete volume is calculated by multiplying length × width × depth. Results are displayed in cubic yards (yd³), cubic feet (ft³), and cubic meters (m³), using standard US measurement units.",
   },
   {
     question: "How much concrete do I need for my project?",
     answer:
-      "Enter the length, width, thickness or depth, and number of identical pieces. The calculator estimates the total concrete volume. For ordering ready-mix concrete, confirm the required quantity and any additional allowance with your supplier.",
+      "Enter length, width, and thickness/depth, along with a recommended 5–10% waste allowance. The calculator estimates your total volume in ready-mix cubic yards as well as the number of premixed bags needed.",
   },
   {
     question: "How many cubic feet are in a cubic yard of concrete?",
     answer:
-      "One cubic yard equals 27 cubic feet. To convert cubic feet to cubic yards, divide the cubic-foot quantity by 27. For example, 54 cubic feet equals 2 cubic yards.",
+      "One cubic yard equals 27 cubic feet (27 ft³). To convert cubic feet to cubic yards, divide the cubic-foot quantity by 27, which is the standard basis for ordering ready-mix concrete.",
   },
   {
-    question: "How many 94 lb cement bags do I need?",
+    question: "How many 80-lb, 60-lb, or 40-lb concrete bags do I need?",
     answer:
-      "The estimated number of cement bags depends on the concrete volume and selected mix ratio. This calculator estimates cement using a cement density of 1440 kg/m³ and a 94 lb bag size, then rounds the bag count up to a whole bag. This is an estimate of cement ingredients, not the number of premixed concrete bags.",
+      "The calculator estimates standard pre-mixed concrete bag quantities (such as 80-lb, 60-lb, or 40-lb bags) based on your project volume and waste allowance. (Note: 94-lb cement bags, 1440 kg/m³ cement density, and 1:2:4 mix proportions are available under optional Metric / Nominal Mix Mode only).",
   },
   {
-    question: "How much sand and aggregate are needed?",
+    question: "How are raw materials (cement, sand, and aggregate) estimated?",
     answer:
-      "Sand and aggregate quantities depend on the concrete volume, selected mix ratio and the calculator's dry-volume estimate. Actual quantities can vary with material grading, moisture content and the specified concrete mix design.",
+      "For standard US ready-mix or bagged concrete, raw material breakdowns are not required. When using the optional Metric / Nominal Mix Mode, sand and aggregate quantities are estimated using dry volume calculations and proportions like 1:2:4, incorporating a standard 1.54 dry volume factor and 1440 kg/m³ cement density.",
   },
   {
     question: "Can I enter measurements in feet and inches?",
     answer:
-      "Yes. The calculator supports feet, inches, meters, centimeters and millimeters. You can choose a unit for each dimension, and the calculator converts the measurements internally before calculating volume.",
+      "Yes. The calculator fully supports US standard units (feet and inches), fractional measurements, as well as metric units (meters, centimeters, and millimeters).",
   },
   {
     question: "Can I estimate concrete material costs?",
     answer:
-      "Yes. Enter prices for cement, sand and aggregate and select the matching price unit. Supported units include 94 lb cement bags, cubic yards, cubic feet, kilograms, pounds, metric tonnes and US short tons where available. The total includes materials for which you enter a price.",
+      "Yes. Enter prices per cubic yard, cubic foot, or per bag (80-lb, 60-lb, 40-lb, or 94-lb) to estimate your total project material costs across materials for which you enter a price.",
   },
   {
     question: "What is dry volume in concrete estimation?",
     answer:
-      "Dry volume estimates the combined volume of ingredients before mixing. This calculator uses a standard factor of 1.54 multiplied by wet concrete volume. It is an estimating assumption, not a substitute for a project-specific mix design.",
+      "Dry volume estimates the combined volume of ingredients before mixing. Under the optional Metric / Nominal Mix Mode, this calculator uses a standard factor of 1.54 multiplied by wet concrete volume as an estimating assumption.",
   },
   {
     question: "Which concrete mix ratios can I use?",
     answer:
-      "The calculator offers preset mix ratios and a custom mix option. Mix ratios are estimating inputs; the appropriate concrete proportions depend on the required strength, exposure conditions, materials and project specifications.",
+      "Standard US projects typically use ready-mix concrete or pre-blended bag strengths (e.g., 3000 PSI, 4000 PSI). Preset mix ratios (such as 1:2:4) and custom mix options are available in the optional Metric / Nominal Mix Mode.",
   },
   {
     question: "How is the water requirement estimated?",
     answer:
-      "The calculator estimates water using a water-cement ratio of 0.50. Actual water requirements depend on the specified mix design, aggregate moisture, admixtures and required workability. Do not use this estimate as a substitute for an approved concrete mix design.",
+      "When calculating raw mix proportions in the optional Metric / Nominal Mix Mode, water can be estimated using a water-cement ratio of 0.50. For ready-mix or bagged concrete, always follow manufacturer instructions or project mix specifications.",
   },
   {
     question: "Does the calculator include a waste allowance?",
     answer:
-      "The current calculator does not add a separate waste allowance. Actual ordering quantities may need an allowance for uneven subgrades, formwork variation, spillage or placement losses. Check the requirements with your concrete supplier.",
+      "Yes. US construction best practices recommend adding a 5–10% waste allowance to your calculated volume when ordering ready-mix concrete or bags to account for uneven subgrades, formwork deflection, and spillage.",
   },
   {
     question: "Is the CornerSpan concrete calculator free?",
     answer:
-      "Yes. The online concrete calculator is free to use on a phone, tablet or computer. You can calculate estimated quantities without creating an account.",
+      "Yes. The online concrete calculator is free to use on any phone, tablet, or computer without creating an account.",
   },
 ];
 

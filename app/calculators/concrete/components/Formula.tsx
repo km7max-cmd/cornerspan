@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -12,135 +11,75 @@ type FormulaItem = {
 
 const formulaItems: FormulaItem[] = [
   {
-    title: "Concrete Volume",
+    title: "Concrete Volume & US Conversions",
     description:
-      "Calculate the wet concrete volume from length, width and depth after converting all dimensions to a common unit.",
-    formula: "Volume = Length × Width × Depth",
-  },
-  {
-    title: "Dimension Conversion",
-    description:
-      "The calculator converts dimensions to meters internally, regardless of the units selected.",
+      "Calculate wet concrete volume from length, width, and depth. US construction standards express volume in cubic feet or cubic yards, where cubic yards are calculated by dividing cubic feet by 27.",
     formulas: [
-      "1 ft = 0.3048 m",
-      "1 in = 0.0254 m",
-      "1 yd = 0.9144 m",
-      "1 cm = 0.01 m",
-      "1 mm = 0.001 m",
-    ],
-  },
-  {
-    title: "US Volume Conversion",
-    description:
-      "Results can be expressed in cubic yards and cubic feet, which are commonly used for US concrete projects.",
-    formulas: [
-      "1 yd³ = 0.764554858 m³",
-      "1 m³ ≈ 1.30795062 yd³",
-      "1 m³ ≈ 35.3146667 ft³",
+      "Volume (ft³) = Length × Width × Depth",
+      "Volume (yd³) = Volume (ft³) ÷ 27",
       "1 yd³ = 27 ft³",
     ],
   },
   {
-    title: "Dry Material Volume",
+    title: "Premix Bag Yields (80-lb, 60-lb, 40-lb)",
     description:
-      "A standard estimation factor is used to account for the difference between wet concrete volume and the combined dry ingredients.",
-    formula: "Dry Volume = Wet Volume × 1.54",
-  },
-  {
-    title: "Concrete Mix Ratio",
-    description:
-      "The dry volume is divided between cement, sand and aggregate according to the selected mix ratio.",
+      "For bagged concrete projects, material quantities are estimated using standard pre-blended bag yields per cubic foot of concrete needed.",
     formulas: [
-      "Total Ratio = Cement + Sand + Aggregate",
-      "Example: 1 : 2 : 4 → Total Ratio = 7",
+      "80-lb bag ≈ 0.60 ft³ yield (approx. 45 bags per yd³)",
+      "60-lb bag ≈ 0.45 ft³ yield (approx. 60 bags per yd³)",
+      "40-lb bag ≈ 0.30 ft³ yield (approx. 90 bags per yd³)",
+      "Bags Needed = Total Cubic Feet Needed ÷ Bag Yield",
     ],
   },
   {
-    title: "Cement Volume",
+    title: "Waste Allowance",
     description:
-      "The cement portion is calculated from the total dry volume and the cement ratio.",
-    formula:
-      "Cement Volume = Dry Volume × (Cement Ratio ÷ Total Ratio)",
+      "US best practices recommend adding a 5% to 10% waste allowance to account for uneven subgrade excavation, spillage, and formwork deflection.",
+    formula: "Total Volume (with waste) = Calculated Volume × (1 + Waste %)",
   },
   {
-    title: "Sand Quantity",
+    title: "Dimension & Unit Conversions",
     description:
-      "The sand quantity is calculated using the sand portion of the mix ratio.",
-    formula:
-      "Sand Volume = Dry Volume × (Sand Ratio ÷ Total Ratio)",
-  },
-  {
-    title: "Aggregate Quantity",
-    description:
-      "The aggregate quantity is calculated using the aggregate portion of the mix ratio.",
-    formula:
-      "Aggregate Volume = Dry Volume × (Aggregate Ratio ÷ Total Ratio)",
-  },
-  {
-    title: "Cement Weight",
-    description:
-      "Cement weight is estimated using a cement bulk density of 1440 kg/m³.",
+      "Standard conversion factors between feet, inches, yards, meters, and centimeters.",
     formulas: [
-      "Cement Weight (kg) = Cement Volume (m³) × 1440",
-      "Cement Weight (lb) = Cement Weight (kg) ÷ 0.45359237",
-    ],
-  },
-  {
-    title: "94 lb Cement Bags",
-    description:
-      "For the US estimate, one cement bag is treated as 94 lb (approximately 42.64 kg). The number of bags is rounded up to a whole bag.",
-    formulas: [
-      "1 bag = 94 lb ≈ 42.64 kg",
-      "Bag Estimate = Cement Weight (lb) ÷ 94",
-      "Displayed Bags = Round Up(Bag Estimate)",
+      "1 ft = 0.3048 m = 12 in",
+      "1 yd = 3 ft = 0.9144 m",
+      "1 m³ = 35.3147 ft³ = 1.30795 yd³",
     ],
   },
   {
     title: "Water Requirement",
     description:
-      "Water is estimated using a water-cement ratio of 0.50. Actual water requirements depend on the mix design, aggregate moisture and workability requirements.",
+      "Mixing water is estimated based on water-cement ratios (typically 0.45 to 0.50) and workability requirements.",
     formulas: [
-      "Water (kg) = Cement Weight (kg) × 0.50",
-      "Water (L) ≈ Water (kg)",
-      "US Gallons = Liters ÷ 3.785411784",
+      "Water = Cement Weight × Water-Cement Ratio",
+      "US Gallons = Liters ÷ 3.7854",
     ],
   },
   {
     title: "Material Cost",
     description:
-      "Enter the price for each material using the same unit selected in the material pricing controls. Only materials with entered prices contribute to the total.",
+      "Calculate total project cost using unit prices entered for premix bags or bulk materials.",
     formulas: [
-      "Cement Cost = Cement Quantity × Cement Unit Price",
-      "Sand Cost = Sand Quantity × Sand Unit Price",
-      "Aggregate Cost = Aggregate Quantity × Aggregate Unit Price",
-      "Total Cost = Cement Cost + Sand Cost + Aggregate Cost",
+      "Material Cost = Quantity × Unit Price",
+      "Total Cost = Sum of All Material Costs",
     ],
   },
   {
-    title: "Material Price Unit Conversion",
+    title: "Multiple Pieces / Slabs",
     description:
-      "Sand and aggregate quantities are converted to the selected pricing unit using the material density where weight-based pricing is selected.",
+      "If calculating multiple identical slabs, footings, or walls, total requirements scale linearly.",
+    formula: "Total Requirement = Requirement per Piece × Quantity",
+  },
+  {
+    title: "Metric / Nominal Mix Mode (Optional)",
+    description:
+      "When using field-batched nominal mix mode rather than standard US premix bags, empirical dry volume factors, mix ratios, and bulk densities apply:",
     formulas: [
-      "yd³ = m³ ÷ 0.764554858",
-      "ft³ = m³ × 35.3146667",
-      "kg = Volume (m³) × Density (kg/m³)",
-      "lb = Weight (kg) ÷ 0.45359237",
-      "tonne = Weight (kg) ÷ 1000",
-      "US ton = Weight (kg) ÷ 907.18474",
+      "Dry Volume = Wet Volume × 1.54 (accounts for aggregate voids)",
+      "Nominal Mix Example: 1 : 2 : 4 (Cement : Sand : Aggregate) → Total Ratio = 7",
+      "Cement Bulk Density = 1440 kg/m³",
     ],
-  },
-  {
-    title: "Multiple Pieces",
-    description:
-      "If multiple identical slabs, footings, walls or other shapes are entered, the calculated quantities are multiplied by the quantity.",
-    formula:
-      "Total Requirement = Requirement per Piece × Quantity",
-  },
-  {
-    title: "Waste Allowance",
-    description:
-      "The current calculation does not add a separate waste allowance. Consider ordering extra material based on project conditions and supplier guidance.",
-    formula: "Current Waste Allowance = 0",
   },
 ];
 
@@ -165,7 +104,7 @@ export default function Formula() {
           </h2>
 
           <p className="mt-1 text-sm text-slate-500 sm:text-base">
-            Understand the concrete volume, material and cost calculations.
+            Understand the concrete volume, US premix bag yields, waste allowance, and cost calculations.
           </p>
         </div>
 
@@ -181,10 +120,7 @@ export default function Formula() {
         <div className="border-t border-slate-100 px-5 py-5 sm:px-7 sm:py-7">
           <div className="rounded-2xl bg-blue-50 px-5 py-4">
             <p className="text-sm leading-6 text-blue-800 sm:text-base">
-              Dimensions are converted to meters for calculation. The
-              calculator estimates wet volume, dry material quantities,
-              cement bags, water and material costs. US customary units
-              are shown for convenient project planning.
+              Calculations adhere to US construction standards: volume in cubic feet and cubic yards (cubic feet ÷ 27), standard 80-lb, 60-lb, and 40-lb premix bag yields, recommended 5–10% waste allowances, and material cost estimations. Metric and nominal mix calculations (1:2:4, 1.54 dry volume factor, 1440 kg/m³) are available in optional Metric / Nominal Mix Mode.
             </p>
           </div>
 
