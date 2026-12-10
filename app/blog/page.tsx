@@ -7,7 +7,13 @@ export const metadata: Metadata = {
   description:
     "Practical construction articles and guides covering all 14 calculators, with US-unit worked examples, material quantities, ordering tips and cost calculations.",
   alternates: {
-    canonical: "/blog",
+    canonical: "https://www.cornerspan.com/blog",
+  },
+  openGraph: {
+    title: "Construction Articles & Guides",
+    description:
+      "Practical construction articles and guides covering all 14 calculators, with US-unit worked examples, material quantities, ordering tips and cost calculations.",
+    url: "https://www.cornerspan.com/blog",
   },
   robots: {
     index: true,

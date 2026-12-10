@@ -6,7 +6,13 @@ export const metadata: Metadata = {
   description:
     "Practical construction guides for concrete, brick dimensions, brick quantity and steel weight calculations. Learn the formulas and use the right construction calculator.",
   alternates: {
-    canonical: "/guides",
+    canonical: "https://www.cornerspan.com/guides",
+  },
+  openGraph: {
+    title: "Construction Guides",
+    description:
+      "Practical construction guides for concrete, brick dimensions, brick quantity and steel weight calculations. Learn the formulas and use the right construction calculator.",
+    url: "https://www.cornerspan.com/guides",
   },
   robots: {
     index: true,

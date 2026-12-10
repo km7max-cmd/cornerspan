@@ -5,7 +5,12 @@ import { ReferenceTable } from "../../components/ReferenceArticle";
 export const metadata: Metadata = {
   title: "About Our Tools, Methods & Corrections",
   description: "How CornerSpan's US construction estimators, takeoff guides and worked examples are prepared, checked and corrected.",
-  alternates: { canonical: "/about" },
+  alternates: { canonical: "https://www.cornerspan.com/about" },
+  openGraph: {
+    title: "About Our Tools, Methods & Corrections",
+    description: "How CornerSpan's US construction estimators, takeoff guides and worked examples are prepared, checked and corrected.",
+    url: "https://www.cornerspan.com/about",
+  },
 };
 
 export default function AboutPage() {

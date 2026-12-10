@@ -81,27 +81,6 @@ export default function Header() {
           </Link>
 
           <Link
-            href="/history"
-            className="text-sm font-semibold text-slate-600 transition hover:text-blue-600"
-          >
-            History
-          </Link>
-
-          <Link
-            href="/favorites"
-            className="text-sm font-semibold text-slate-600 transition hover:text-blue-600"
-          >
-            Favorites
-          </Link>
-
-          <Link
-            href="/settings"
-            className="text-sm font-semibold text-slate-600 transition hover:text-blue-600"
-          >
-            Settings
-          </Link>
-
-          <Link
             href="/guides"
             className="text-sm font-semibold text-slate-600 transition hover:text-blue-600"
           >
@@ -194,30 +173,6 @@ export default function Header() {
               className="rounded-xl px-4 py-3 font-semibold text-slate-700 transition hover:bg-blue-50 hover:text-blue-600"
             >
               All Calculators
-            </Link>
-
-            <Link
-              href="/history"
-              onClick={closeMenu}
-              className="rounded-xl px-4 py-3 font-semibold text-slate-700 transition hover:bg-blue-50 hover:text-blue-600"
-            >
-              History
-            </Link>
-
-            <Link
-              href="/favorites"
-              onClick={closeMenu}
-              className="rounded-xl px-4 py-3 font-semibold text-slate-700 transition hover:bg-blue-50 hover:text-blue-600"
-            >
-              Favorites
-            </Link>
-
-            <Link
-              href="/settings"
-              onClick={closeMenu}
-              className="rounded-xl px-4 py-3 font-semibold text-slate-700 transition hover:bg-blue-50 hover:text-blue-600"
-            >
-              Settings
             </Link>
 
             <Link
