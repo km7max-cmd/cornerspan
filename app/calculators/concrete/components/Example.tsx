@@ -1,7 +1,13 @@
 import { calculateConcrete } from "../utils/calculateConcrete";
 
-// Keep the public walkthrough tied to the same full-precision bag calculation.
-const example = calculateConcrete(10, 10, 4, "Feet", "Feet", "Inch", { cement: 1, sand: 2, aggregate: 4 });
+// Worked example for a 10x12 ft slab at 4 inches thick using US construction standards.
+const example = calculateConcrete(10, 12, 4, "Feet", "Feet", "Inch", { cement: 1, sand: 2, aggregate: 4 });
+
+const volumeFt3 = example.volumeFt3;
+const volumeYd3 = example.volumeYd3;
+const volumeYd3WithWaste = volumeYd3 * 1.05; // 5% waste
+const bags80Lb = Math.ceil((volumeFt3 * 1.05) / 0.60);
+const bags60Lb = Math.ceil((volumeFt3 * 1.05) / 0.45);
 
 export default function Example() {
   return (
@@ -23,7 +29,8 @@ export default function Example() {
 
         <p className="mt-1 max-w-2xl text-sm leading-6 text-slate-500 sm:text-base">
           Learn how to estimate concrete volume and material quantities
-          for a residential concrete slab using US customary units.
+          for a standard residential slab (10×12 ft, 4 in thick) using US customary units,
+          ready-mix delivery, and premix bag counts with waste allowances.
         </p>
       </div>
 
@@ -35,10 +42,10 @@ export default function Example() {
         <div className="mt-4 grid gap-3 sm:grid-cols-2">
           <InputItem label="Concrete Form" value="Slab" />
           <InputItem label="Length" value="10 ft" />
-          <InputItem label="Width" value="10 ft" />
+          <InputItem label="Width" value="12 ft" />
           <InputItem label="Thickness" value="4 in" />
-          <InputItem label="Quantity" value="1" />
-          <InputItem label="Illustrative Mix Ratio" value="1 : 2 : 4" />
+          <InputItem label="Waste Allowance" value="5% – 10%" />
+          <InputItem label="Delivery / Material Mode" value="Ready-Mix (yd³) & Premix Bags (80 lb / 60 lb)" />
         </div>
 
         <div className="mt-7">
@@ -50,67 +57,43 @@ export default function Example() {
             <ExampleStep
               number="1"
               title="Calculate wet concrete volume"
-              formula={`10 × 10 × (4 ÷ 12) ≈ ${example.volumeFt3.toFixed(3)} ft³`}
+              formula={`10 ft × 12 ft × (4 in ÷ 12) = ${volumeFt3.toFixed(1)} ft³`}
             />
 
             <ExampleStep
               number="2"
-              title="Convert to cubic yards"
-              formula={`Unrounded cubic feet ÷ 27 ≈ ${example.volumeYd3.toFixed(3)} yd³`}
+              title="Convert to cubic yards for ready-mix delivery"
+              formula={`${volumeFt3.toFixed(1)} ft³ ÷ 27 = ${volumeYd3.toFixed(3)} yd³`}
             />
 
             <ExampleStep
               number="3"
-              title="Estimate dry material volume"
-              formula={`${example.volume.toFixed(10)} m³ × 1.54 ≈ ${example.dryVolume.toFixed(3)} m³`}
+              title="Add waste allowance (5% to 10% recommended)"
+              formula={`${volumeYd3.toFixed(3)} yd³ × 1.05 (5% waste) = ${volumeYd3WithWaste.toFixed(3)} yd³ (Recommended order: ~1.6 yd³)`}
             />
 
             <ExampleStep
               number="4"
-              title="Calculate total mix ratio"
-              formula="1 + 2 + 4 = 7"
+              title="Estimate 80-lb premix bags (Yields ≈ 0.60 ft³ per bag)"
+              formula={`(${volumeFt3.toFixed(1)} ft³ × 1.05) ÷ 0.60 = 70.0 bags → ${bags80Lb} bags`}
             />
 
             <ExampleStep
               number="5"
-              title="Estimate cement volume"
-              formula={`Unrounded dry volume × (1 ÷ 7) ≈ ${example.cementVolume.toFixed(3)} m³`}
+              title="Estimate 60-lb premix bags (Yields ≈ 0.45 ft³ per bag)"
+              formula={`(${volumeFt3.toFixed(1)} ft³ × 1.05) ÷ 0.45 = 93.3 bags → ${bags60Lb} bags`}
             />
 
             <ExampleStep
               number="6"
-              title="Estimate cement weight"
-              formula={`Unrounded cement volume × 1440 ≈ ${example.cementWeight.toFixed(0)} kg ≈ ${example.cementWeightLb.toFixed(1)} lb`}
-            />
-
-            <ExampleStep
-              number="7"
-              title="Estimate 94 lb cement bags"
-              formula={`${example.cementWeightLb.toFixed(1)} lb ÷ 94 ≈ ${(example.cementWeightLb / 94).toFixed(3)} → ${example.cementBags} whole bags`}
-            />
-
-            <ExampleStep
-              number="8"
-              title="Estimate sand volume"
-              formula={`Unrounded dry volume × (2 ÷ 7) ≈ ${example.sand.toFixed(3)} m³ ≈ ${example.sandYd3.toFixed(3)} yd³`}
-            />
-
-            <ExampleStep
-              number="9"
-              title="Estimate aggregate volume"
-              formula={`Unrounded dry volume × (4 ÷ 7) ≈ ${example.aggregate.toFixed(3)} m³ ≈ ${example.aggregateYd3.toFixed(3)} yd³`}
-            />
-
-            <ExampleStep
-              number="10"
-              title="Estimate mixing water"
-              formula={`Unrounded cement mass × 0.50 ≈ ${example.water.toFixed(1)} L ≈ ${example.waterGallons.toFixed(1)} US gal`}
+              title="Metric / Nominal Mix Mode (optional) — Site-Mix / Portland Cement Alternative"
+              formula={`Dry volume: ${example.dryVolume.toFixed(3)} m³ | 1:2:4 mix ratio | Cement: ${example.cementBags} bags (94 lb)`}
             />
           </div>
         </div>
 
         <p className="mt-5 text-sm leading-7 text-slate-600">
-          Displayed intermediate values are approximations. Using the full dimensions and stated mix assumptions gives about 7.013 bags before whole-bag rounding, so the purchase count is 8 bags. Rounding the cement volume too early can incorrectly reduce the result to 7. These are Portland cement ingredient bags, not bags of premixed concrete.
+          Ready-mix concrete is typically ordered in cubic yards (rounded to the nearest quarter or half yard), while bags of premix concrete (80 lb or 60 lb) are ideal for smaller pads and walkways. Always include a 5% to 10% waste allowance for uneven subgrades, form deflection, and spills.
         </p>
 
         <div className="mt-7 rounded-2xl bg-blue-50 p-5">
@@ -120,38 +103,33 @@ export default function Example() {
 
           <div className="mt-4 grid gap-3 sm:grid-cols-2">
             <ResultItem
-              label="Concrete Volume"
-              value={`${example.volumeYd3.toFixed(3)} yd³`}
+              label="Ready-Mix Volume (Exact)"
+              value={`${volumeYd3.toFixed(3)} yd³ (${volumeFt3.toFixed(1)} ft³)`}
             />
 
             <ResultItem
-              label="Concrete Volume"
-              value={`${example.volumeFt3.toFixed(3)} ft³`}
+              label="Recommended Ready-Mix Order (5% Waste)"
+              value={`${volumeYd3WithWaste.toFixed(3)} yd³ (~1.6 yd³)`}
             />
 
             <ResultItem
-              label="Dry Material Volume"
-              value={`${example.dryVolume.toFixed(3)} m³`}
+              label="80-lb Premix Bags (with 5% waste)"
+              value={`${bags80Lb} bags`}
             />
 
             <ResultItem
-              label="Cement"
-              value={`${example.cementBags} bags (94 lb)`}
+              label="60-lb Premix Bags (with 5% waste)"
+              value={`${bags60Lb} bags`}
             />
 
             <ResultItem
-              label="Sand"
-              value={`${example.sandYd3.toFixed(3)} yd³`}
+              label="Metric / Nominal Mix Mode (optional)"
+              value={`${example.cementBags} bags (94 lb cement) | ${example.sandYd3.toFixed(3)} yd³ sand | ${example.aggregateYd3.toFixed(3)} yd³ aggregate`}
             />
 
             <ResultItem
-              label="Aggregate"
-              value={`${example.aggregateYd3.toFixed(3)} yd³`}
-            />
-
-            <ResultItem
-              label="Water"
-              value={`${example.waterGallons.toFixed(1)} US gal`}
+              label="Mixing Water"
+              value={`${example.waterGallons.toFixed(1)} US gal (${example.water.toFixed(1)} L)`}
             />
           </div>
         </div>
@@ -162,13 +140,7 @@ export default function Example() {
           </h3>
 
           <p className="mt-2 text-sm leading-6 text-amber-800 sm:text-base">
-            This is an illustrative material estimate, not a guaranteed
-            ready-mix order quantity or structural mix design. A 1:2:4
-            ratio is used only to demonstrate the arithmetic. Actual
-            concrete mix proportions, cement requirements, water content
-            and aggregate quantities depend on the specified mix design
-            and material properties. Confirm ordering quantities with
-            your concrete supplier.
+            This is an illustrative material estimate for standard US construction projects. Ready-mix quantities should be confirmed with your local concrete supplier, and premix bag counts include a 5% waste allowance. The metric 1:2:4 nominal mix mode is available as an optional reference for site-mixed batches.
           </p>
         </div>
       </div>
