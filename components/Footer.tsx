@@ -108,10 +108,6 @@ export default function Footer() {
             />
           </Link>
 
-          <p className="mt-2 text-[9px] font-bold uppercase tracking-[0.22em] text-slate-300">
-            Construction Calculators
-          </p>
-
           <p className="mt-3 max-w-xl text-sm leading-6 text-slate-300">
             Professional construction calculators for contractors,
             engineers, builders and homeowners.

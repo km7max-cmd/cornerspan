@@ -4,7 +4,6 @@ import type { Metadata } from "next";
 import Hero from "../components/Hero";
 import ProjectPlanning from "../components/ProjectPlanning";
 import HowItWorks from "../components/HowItWorks";
-import Features from "../components/Features";
 import FAQ from "../components/FAQ";
 import CTA from "../components/CTA";
 import CalculatorGuides from "../components/CalculatorGuides";
@@ -106,8 +105,6 @@ export default function Home() {
       <PopularCalculators />
 
       <ProjectPlanning />
-
-      <Features />
 
       <HowItWorks />
 
