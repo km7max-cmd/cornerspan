@@ -156,7 +156,7 @@ const articles: CalculatorArticle[] = [
   {
     "slug": "tile-calculation-guide",
     "title": "US Tile Calculation Guide: Common Sizes, Waste & Box Formulas",
-    "description": "Learn how to calculate tile for floors and walls. Compare common US tile sizes (3x6 subway, 12x12, 12x24, 18x18, 24x24), waste allowances, box rounding, mortar, grout, and step-by-step worked examples at /calculators/tile.",
+    "description": "Learn how to calculate tile for floors and walls. Compare common US tile sizes (3x6 subway, 12x12, 12x24, 18x18, 24x24), waste allowances, box rounding, mortar, grout, and step-by-step worked examples.",
     "category": "Flooring",
     "tags": [
       "tile",
@@ -167,9 +167,9 @@ const articles: CalculatorArticle[] = [
     "publishedAt": "2026-10-26",
     "modifiedAt": "2026-10-29",
     "intro": [
-      "For 100 square feet, you need 110 tiles when each 12x12 tile covers one square foot and you add 10% for cuts. With ten tiles per box, that is 11 boxes.",
-      "The number on the calculator and the number in your cart can differ. Tile comes in boxes, and one extra required tile can mean buying another full carton. Work out the coverage first; round the purchase quantity only after you've allowed for cuts.",
-      "This comprehensive guide expands beyond the basic 100-sq-ft calculation to cover US standard tile dimensions, common format comparisons, waste allowance factors for straight and diagonal layouts, box-rounding rules, mortar and grout estimation, and step-by-step examples for bathroom floors and kitchen backsplashes using the Tile Calculator at /calculators/tile."
+      "For accurate **tile calculation** across **100 square feet**, you need **110 tiles** when each 12x12 tile covers one square foot and you add **10% waste** for cuts. With ten tiles per box, that is 11 boxes.",
+      "The number on the calculator and the number in your cart can differ. Tile comes in boxes, and one extra required tile can mean buying another full carton. Work out the **coverage** first; round the purchase quantity only after you've allowed for **cutting waste**.",
+      "This comprehensive guide expands beyond the basic **100-sq-ft** calculation to cover US standard tile dimensions, common format comparisons, **waste allowance** factors for straight and diagonal layouts, box-rounding rules, mortar and grout estimation, and step-by-step examples for bathroom floors and kitchen backsplashes."
     ],
     "formula": "Tiles = round up [surface area ÷ tile area × allowance factor]; boxes = round up [tiles ÷ tiles per box]",
     "example": [
@@ -204,8 +204,8 @@ const articles: CalculatorArticle[] = [
         "id": "size-comparison",
         "title": "Common US tile sizes: coverage and 100 sq ft reference table",
         "paragraphs": [
-          "Choosing the right tile format changes both the visual scale of a room and the total number of units required. A standard 12x12 tile covers exactly one square foot, making manual arithmetic straightforward. Larger formats like 12x24 or 24x24 cover more area per piece but require careful perimeter planning to minimize awkward cuts.",
-          "The reference table below compares net coverage and tile counts for 100 square feet across five common US tile formats, before applying cutting waste."
+          "Choosing the right **tile format** changes both the visual scale of a room and the total number of units required. A standard **12x12 tile** covers exactly one square foot, making manual arithmetic straightforward. Larger formats like 12x24 or 24x24 cover more area per piece but require careful perimeter planning to minimize awkward cuts.",
+          "The reference table below compares net coverage and tile counts for **100 square feet** across five common US tile formats, before applying cutting waste."
         ],
         "table": {
           "caption": "Net coverage per tile and tiles needed for 100 square feet across common US format sizes, before cutting allowance.",
@@ -302,7 +302,7 @@ const articles: CalculatorArticle[] = [
   {
     "slug": "paint-calculation-guide",
     "title": "How Much Paint for a 10x10 Room? Complete US Paint Calculation Guide",
-    "description": "Calculate interior paint quantities for 10x10, 12x12, 12x15, and 15x20 rooms with US coverage tables (350-400 sq ft/gal for 1 & 2 coats), smooth vs textured wall rates, primer rules, door/window deductions, sheen guides, and a 14x16 living room worked example at /calculators/paint.",
+    "description": "Calculate interior paint quantities for 10x10, 12x12, 12x15, and 15x20 rooms with US coverage tables (350-400 sq ft/gal for 1 & 2 coats), smooth vs textured wall rates, primer rules, door/window deductions, sheen guides, and a 14x16 living room worked example.",
     "category": "Painting",
     "tags": [
       "paint",
@@ -313,9 +313,9 @@ const articles: CalculatorArticle[] = [
     "publishedAt": "2026-10-26",
     "modifiedAt": "2026-12-09",
     "intro": [
-      "A standard 10x10 room with 8-foot walls requires approximately 1.83 gallons of paint for two coats at 350 square feet per gallon, before accounting for door and window deductions. Rounded up to US retail quarter-gallon purchase increments, you will need 2 gallons for the walls.",
-      "While a 10x10 room describes floor dimensions, wall area is determined by perimeter (length plus width times two) multiplied by ceiling height. Ceiling, trim, baseboards, and primers are calculated separately because they use different surface areas, prep methods, and product formulations.",
-      "This comprehensive US guide expands beyond the baseline 10x10 room to provide multi-room reference tables across 8 ft and 9 ft ceilings, smooth versus textured drywall coverage rates, primer sealing rules, standard door and window deduction allowances, room-by-room sheen selections, and a detailed second worked example for a 14x16 living room using the Paint Calculator at /calculators/paint."
+      "A standard **10x10 room** with **8-foot walls** requires a precise **paint calculation** yielding approximately **1.83 gallons** of paint for two coats at **350 sq ft per gallon**, before accounting for door and window deductions. Rounded up to US retail quarter-gallon purchase increments, you will need **2 gallons** for the walls.",
+      "While a **10x10 room** describes floor dimensions, **wall area** is determined by perimeter (length plus width times two) multiplied by **ceiling height**. Ceiling, trim, baseboards, and primers are calculated separately because they use different surface areas, prep methods, and product formulations.",
+      "This comprehensive US guide expands beyond the baseline **10x10 room** to provide multi-room reference tables across **8 ft** and **9 ft ceilings**, smooth versus textured drywall coverage rates, primer sealing rules, standard door and window deduction allowances, room-by-room sheen selections, and a detailed second worked example for a **14x16 living room** using the Paint Calculator."
     ],
     "formula": "Gallons = net painted wall area (sq ft) × coats ÷ coverage rate (sq ft per gallon per coat)",
     "example": [
@@ -353,10 +353,10 @@ const articles: CalculatorArticle[] = [
     "sections": [
       {
         "id": "room-sizes-table",
-        "title": "US room sizes reference table: walls and gallon estimates (350–400 sq ft/gal)",
+        "title": "US room sizes reference table for paint calculation: walls and gallon estimates (350–400 sq ft/gal)",
         "paragraphs": [
-          "Room proportions and ceiling heights dictate total wall surface area. Real-world residential projects in the US commonly feature standard ceiling heights of 8 feet or 9 feet.",
-          "The comprehensive reference table below compares gross wall areas and estimated paint quantities at standard US coverage rates (350 and 400 square feet per gallon) across frequent room sizes for both 1-coat and 2-coat applications before opening deductions."
+          "Room proportions and ceiling heights dictate total **wall surface area**. Real-world residential projects in the US commonly feature standard ceiling heights of **8 feet** or **9 feet**.",
+          "The comprehensive reference table below compares gross wall areas and **estimated paint quantities** at standard US coverage rates (**350** and **400 square feet per gallon**) across frequent room sizes for both 1-coat and 2-coat applications before opening deductions."
         ],
         "table": {
           "caption": "Gross wall area and estimated paint quantities for common US room sizes and ceiling heights across standard coverage rates.",
@@ -383,57 +383,57 @@ const articles: CalculatorArticle[] = [
       },
       {
         "id": "surface-coverage",
-        "title": "Surface coverage guidelines: smooth vs. textured walls, primer, and opening deductions",
+        "title": "Surface coverage guidelines in paint calculation: smooth vs. textured walls, primer, and opening deductions",
         "paragraphs": [
-          "Paint absorption and spread rates vary significantly based on substrate texture, porosity, surface prep, and unpainted architectural openings.",
-          "Smooth Drywall vs. Textured Surfaces: Standard primed or smooth drywall typically achieves 350 to 400 square feet per gallon per coat with high-quality interior latex paint. In contrast, heavy wall textures, knockdown, popcorn ceilings, unprimed masonry, or rough plaster absorb substantially more paint, reducing coverage to 250 to 300 square feet per gallon per coat.",
-          "Primer Rules and Porosity: Primer is engineered to seal porous patches, lock in stains, and provide a uniform bonding surface rather than deliver final color coverage. While standard primers cover 300 to 400 square feet per gallon, newly installed bare drywall or repaired plaster requires a dedicated PVA sealer or stain-blocking primer coat calculated separately.",
-          "Door and Window Deduction Rules: Subtracting unpainted openings prevents purchasing surplus paint. Standard interior door openings account for approximately 20 square feet (e.g., 3 ft × 7 ft), while standard windows account for approximately 15 square feet (e.g., 3 ft × 5 ft). For rooms featuring oversized sliding glass doors, picture windows, or double French doors, measure actual frame dimensions rather than applying default allowances."
+          "Paint **absorption and spread rates** vary significantly based on **substrate texture**, porosity, surface prep, and unpainted architectural openings.",
+          "Smooth Drywall vs. Textured Surfaces: Standard primed or smooth drywall typically achieves **350 to 400 square feet per gallon** per coat with high-quality interior latex paint. In contrast, heavy wall textures, knockdown, popcorn ceilings, unprimed masonry, or rough plaster absorb substantially more paint, reducing coverage to **250 to 300 square feet per gallon** per coat.",
+          "Primer Rules and Porosity: Primer is engineered to seal porous patches, lock in stains, and provide a **uniform bonding surface** rather than deliver final color coverage. While standard primers cover **300 to 400 square feet per gallon**, newly installed bare drywall or repaired plaster requires a dedicated **PVA sealer** or stain-blocking primer coat calculated separately.",
+          "Door and Window Deduction Rules: Subtracting unpainted openings prevents purchasing **surplus paint**. Standard interior door openings account for approximately **20 square feet** (e.g., 3 ft × 7 ft), while standard windows account for approximately **15 square feet** (e.g., 3 ft × 5 ft). For rooms featuring oversized sliding glass doors, picture windows, or double French doors, measure actual frame dimensions rather than applying default allowances."
         ]
       },
       {
         "id": "finish-sheen-guide",
         "title": "Quick finish and sheen guide by room type",
         "paragraphs": [
-          "Choosing the appropriate paint sheen balances aesthetic appearance with cleanability, light reflection, and durability across different interior environments.",
-          "Flat / Matte: Provides maximum light diffusion and effectively hides minor wall imperfections. Ideal for low-traffic ceilings and adult bedrooms where scrubbing is infrequent.",
-          "Eggshell / Low-Sheen: Features a velvety luster with minimal light reflection. The most popular choice for living rooms, dining rooms, and hallways because it cleans more easily than flat paint while masking surface textures.",
-          "Satin: Offers a smooth, durable finish with a gentle sheen. Recommended for children's bedrooms, family rooms, home offices, and rental properties where walls require occasional washing.",
-          "Semi-Gloss / Gloss: Highly moisture-resistant and durable with a noticeable sheen. Essential for kitchens, bathrooms, laundry rooms, trim, baseboards, doors, and cabinetry where frequent cleaning and high humidity demand a tough protective barrier."
+          "Choosing the appropriate **paint sheen** balances aesthetic appearance with cleanability, light reflection, and **durability** across different interior environments.",
+          "Flat / Matte: Provides maximum light diffusion and effectively hides **minor wall imperfections**. Ideal for low-traffic ceilings and adult bedrooms where scrubbing is infrequent.",
+          "Eggshell / Low-Sheen: Features a velvety luster with **minimal light reflection**. The most popular choice for living rooms, dining rooms, and hallways because it cleans more easily than flat paint while masking surface textures.",
+          "Satin: Offers a smooth, durable finish with a **gentle sheen**. Recommended for children's bedrooms, family rooms, home offices, and rental properties where walls require occasional washing.",
+          "Semi-Gloss / Gloss: Highly **moisture-resistant** and durable with a noticeable sheen. Essential for kitchens, bathrooms, laundry rooms, trim, baseboards, doors, and cabinetry where frequent cleaning and high humidity demand a tough protective barrier."
         ]
       },
       {
         "id": "second-example",
         "title": "Second worked example: 14x16 living room with 9-foot ceilings and openings",
         "paragraphs": [
-          "Larger living spaces require careful calculation of perimeter, wall height, and structural openings. Consider a 14 ft × 16 ft living room with 9-foot ceilings.",
-          "Perimeter Calculation: 2 × (14 ft + 16 ft) = 60 linear feet. Gross wall area: 60 ft × 9 ft = 540 square feet.",
-          "Opening Deductions: The room features 1 interior doorway (~21 sq ft) and 2 standard windows (~15 sq ft each = 30 sq ft), totaling 51 square feet of unpainted openings. Net painted wall area: 540 sq ft - 51 sq ft = 489 square feet.",
-          "Coat and Gallon Calculation: Applying two coats requires 489 sq ft × 2 coats = 978 coat-square-feet. At a standard coverage rate of 350 square feet per gallon, 978 ÷ 350 = 2.79 gallons. Rounded up to the next quarter gallon in US retail packaging increments, purchase 3.0 gallons of wall paint."
+          "Larger living spaces require careful calculation of perimeter, wall height, and **structural openings**. Consider a **14 ft × 16 ft living room** with **9-foot ceilings**.",
+          "Perimeter Calculation: **2 × (14 ft + 16 ft) = 60 linear feet**. Gross wall area: **60 ft × 9 ft = 540 square feet**.",
+          "Opening Deductions: The room features **1 interior doorway** (~21 sq ft) and **2 standard windows** (~15 sq ft each = 30 sq ft), totaling **51 square feet** of unpainted openings. Net painted wall area: **540 sq ft - 51 sq ft = 489 square feet**.",
+          "Coat and Gallon Calculation: Applying two coats requires **489 sq ft × 2 coats = 978 coat-square-feet**. At a standard coverage rate of **350 square feet per gallon**, **978 ÷ 350 = 2.79 gallons**. Rounded up to the next quarter gallon in US retail packaging increments, purchase **3.0 gallons** of wall paint."
         ]
       },
       {
         "id": "ceiling-estimate",
         "title": "Estimate a ceiling separately",
         "paragraphs": [
-          "Ceilings are calculated independently using floor length times width (e.g., a 10x10 room has a 100 sq ft ceiling). Two coats at 350 sq ft per gallon require about 0.57 gallon before rounding; ceiling height is not factored into flat ceiling area calculations.",
-          "The Paint Calculator rounds US purchases to quarter-gallon increments. This ceiling example rounds up to 0.75 gallon. Note that this is a mathematical quantity estimate, not a guarantee that the product is packaged in fractional containers or that quarts cost one-quarter of a gallon price."
+          "Ceilings are **calculated independently** using floor length times width (e.g., a **10x10 room** has a **100 sq ft ceiling**). Two coats at **350 sq ft per gallon** require about **0.57 gallon** before rounding; ceiling height is not factored into flat ceiling area calculations.",
+          "The Paint Calculator rounds US purchases to **quarter-gallon increments**. This ceiling example rounds up to **0.75 gallon**. Note that this is a mathematical quantity estimate, not a guarantee that the product is packaged in fractional containers or that quarts cost one-quarter of a gallon price."
         ]
       },
       {
         "id": "budget-and-ordering",
         "title": "Building a realistic paint budget and ordering rules",
         "paragraphs": [
-          "At an illustrative retail price of $45 per gallon, the 3-gallon wall requirement for the 14x16 living room totals $135.00 before tax. Always verify local store pricing and packaging availability (gallons, quarts, or 5-gallon pails).",
-          "Labor estimates apply to net painted surface area rather than total coat-square-feet. Factor in primer, painter's tape, roller covers, drop cloths, wall repair compound, and local sales tax separately before starting your project."
+          "At an illustrative retail price of **$45 per gallon**, the 3-gallon wall requirement for the **14x16 living room** totals **$135.00 before tax**. Always verify local store pricing and packaging availability (gallons, quarts, or 5-gallon pails).",
+          "Labor estimates apply to **net painted surface area** rather than total coat-square-feet. Factor in primer, **painter's tape**, roller covers, drop cloths, wall repair compound, and local sales tax separately before starting your project."
         ]
       },
       {
         "id": "using-calculator",
         "title": "Using the Paint Calculator",
         "paragraphs": [
-          "Enter your exact room dimensions, ceiling height, door and window counts, number of coats, and product coverage rate at /calculators/paint. The calculator instantly computes net wall area, ceiling area, required gallons, purchase rounding, and estimated material cost.",
-          "Always review manufacturer technical data sheets for specific spread rates, dry times, and recoat windows before beginning your painting project."
+          "Enter your exact **room dimensions**, ceiling height, door and window counts, number of coats, and **product coverage rate**. The calculator instantly computes **net wall area**, ceiling area, required gallons, purchase rounding, and **estimated material cost**.",
+          "Always review manufacturer **technical data sheets** for specific spread rates, dry times, and **recoat windows** before beginning your painting project."
         ]
       }
     ],
