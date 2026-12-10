@@ -1,4 +1,5 @@
 import { calculatorArticles } from "./calculator-articles";
+import { articleImages } from "./article-images";
 
 export type BlogPost = {
   slug: string;
@@ -9,6 +10,7 @@ export type BlogPost = {
   publishedAt: string;
   modifiedAt?: string;
   calculatorHref: string;
+  image?: string;
 };
 
 const existingPosts: BlogPost[] = [
@@ -71,12 +73,48 @@ const existingPosts: BlogPost[] = [
   },
 ];
 
+function getPostImage(slug: string, calculatorHref: string): string | undefined {
+  const blogKey = `/blog/${slug}`;
+  if (articleImages[blogKey]?.social) return articleImages[blogKey].social;
+  if (articleImages[blogKey]?.src) return articleImages[blogKey].src;
+
+  if (slug.includes("brick")) return articleImages["/guides/brick-calculation"]?.social || "/brick-calculator-infographic.webp";
+  if (slug.includes("concrete")) return articleImages["/guides/concrete-volume"]?.social || "/concrete-calculator-infographic.webp";
+  if (slug.includes("square-footage")) return "/square-footage-guide.webp";
+  if (slug.includes("trapezoid")) return "/trapezoid-area-guide.webp";
+  if (slug.includes("roof")) return "/images/guides/roof-pitch-rise-run.webp";
+  if (slug.includes("cost") || slug.includes("budget")) return "/images/guides/construction-project-budget.webp";
+  if (slug.includes("checklist") || slug.includes("material")) return "/images/guides/patio-material-takeoff.webp";
+
+  if (calculatorHref.includes("concrete")) return "/concrete-calculator-infographic.webp";
+  if (calculatorHref.includes("brick")) return "/brick-calculator-infographic.webp";
+  if (calculatorHref.includes("square-footage")) return "/square-footage-guide.webp";
+  if (calculatorHref.includes("area")) return "/trapezoid-area-guide.webp";
+  if (calculatorHref.includes("roofing")) return "/roofing-calculator-hero.webp";
+  if (calculatorHref.includes("paint")) return "/paint-calculator.webp";
+  if (calculatorHref.includes("fence")) return "/cornerspan-fence-calculator-hero.webp";
+  if (calculatorHref.includes("gravel")) return "/cornerspan-gravel-calculator-hero.webp";
+  if (calculatorHref.includes("asphalt")) return "/cornerspan-asphalt-calculator-hero.webp";
+  if (calculatorHref.includes("paver")) return "/cornerspan-paver-calculator-hero.webp";
+  if (calculatorHref.includes("sod-turf")) return "/cornerspan-sod-turf-calculator-hero.webp";
+  if (calculatorHref.includes("tile")) return "/cornerspan-tile-calculator-hero.webp";
+  if (calculatorHref.includes("topsoil")) return "/cornerspan-topsoil-calculator-hero.webp";
+
+  return "/og-image.webp";
+}
 
 // Preserve established URLs and publication dates while replacing incomplete content.
 export const blogPosts: BlogPost[] = [
   ...existingPosts.map(post => {
     const article = calculatorArticles.find(item => item.slug === post.slug);
-    return article ? {...post, title:article.title, description:article.description, modifiedAt:article.modifiedAt} : post;
+    const resolved = article ? {...post, title:article.title, description:article.description, modifiedAt:article.modifiedAt} : post;
+    return {
+      ...resolved,
+      image: resolved.image || getPostImage(resolved.slug, resolved.calculatorHref),
+    };
   }),
-  ...calculatorArticles.filter(article => !existingPosts.some(post => post.slug === article.slug)).map(({slug,title,description,category,tags,publishedAt,modifiedAt,calculatorHref}) => ({slug,title,description,category,tags,publishedAt,modifiedAt,calculatorHref})),
+  ...calculatorArticles.filter(article => !existingPosts.some(post => post.slug === article.slug)).map(({slug,title,description,category,tags,publishedAt,modifiedAt,calculatorHref}) => ({
+    slug,title,description,category,tags,publishedAt,modifiedAt,calculatorHref,
+    image: getPostImage(slug, calculatorHref),
+  })),
 ];

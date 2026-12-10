@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import Link from "next/link";
 import { blogPosts } from "../../data/blog";
@@ -21,7 +20,7 @@ type Article = {
   description: string;
   category: string;
   href: string;
-  imageTitle: string;
+  image?: string;
   type: "concrete" | "brick" | "square" | "materials";
 };
 
@@ -46,7 +45,7 @@ const articles: Article[] = [...blogPosts]
       description: post.description,
       category: post.category,
       href: `/blog/${post.slug}`,
-      imageTitle: post.title.toUpperCase(),
+      image: post.image,
       type,
     };
   });
@@ -77,122 +76,6 @@ const relatedGuides = [
     href: "/guides/steel-weight",
   },
 ];
-
-function GuideIllustration({
-  type,
-  title,
-}: {
-  type: Article["type"];
-  title: string;
-}) {
-  return (
-    <div className="relative aspect-[1.12/1] overflow-hidden bg-gradient-to-br from-blue-50 via-white to-cyan-100">
-      <div className="absolute -right-8 -top-8 h-28 w-28 rounded-full bg-blue-100" />
-      <div className="absolute -bottom-12 -left-8 h-32 w-32 rounded-full bg-cyan-100" />
-
-      <div className="absolute right-2.5 top-2.5 z-10 max-w-[72%] rounded-xl border border-white/80 bg-white/95 px-3 py-2 shadow-md">
-        <p className="text-[10px] font-extrabold leading-tight tracking-wide text-slate-950 sm:text-xs">
-          {title}
-        </p>
-      </div>
-
-      <div className="absolute bottom-3 left-3 z-10 sm:left-5">
-        <svg
-          viewBox="0 0 180 130"
-          className="h-[105px] w-[145px] sm:h-[125px] sm:w-[165px]"
-          aria-hidden="true"
-        >
-          <ellipse
-            cx="85"
-            cy="116"
-            rx="70"
-            ry="9"
-            fill="#bae6fd"
-          />
-
-          {type === "concrete" && (
-            <>
-              <path
-                d="M25 100 L25 45 L130 45 L130 100 Z"
-                fill="#94a3b8"
-                stroke="#475569"
-                strokeWidth="3"
-              />
-              <path
-                d="M25 60 H130 M25 80 H130"
-                stroke="#e2e8f0"
-                strokeWidth="3"
-              />
-              <path
-                d="M40 35 H115"
-                stroke="#f59e0b"
-                strokeWidth="5"
-              />
-              <path
-                d="M45 28 V42 M110 28 V42"
-                stroke="#f59e0b"
-                strokeWidth="4"
-              />
-            </>
-          )}
-
-          {type === "brick" && (
-            <>
-              <rect
-                x="30"
-                y="42"
-                width="110"
-                height="70"
-                rx="3"
-                fill="#dc654b"
-              />
-              <path
-                d="M30 59 H140 M30 77 H140 M30 95 H140"
-                stroke="#fff7ed"
-                strokeWidth="3"
-              />
-              <path
-                d="M55 42 V59 M110 42 V59 M42 59 V77 M82 59 V77 M125 59 V77 M55 77 V95 M110 77 V95 M42 95 V112 M82 95 V112 M125 95 V112"
-                stroke="#fff7ed"
-                strokeWidth="3"
-              />
-            </>
-          )}
-
-          {type === "materials" && (<g><rect x="45" y="25" width="90" height="88" rx="8" fill="#1e3a8a"/><rect x="57" y="36" width="66" height="22" rx="3" fill="#bfdbfe"/><path d="M58 73h12m12 0h12m12 0h12M58 92h12m12 0h12m12 0h12" stroke="#fff" strokeWidth="6"/></g>)}
-          {type === "square" && (
-            <>
-              <rect
-                x="35"
-                y="30"
-                width="100"
-                height="76"
-                rx="3"
-                fill="#dbeafe"
-                stroke="#2563eb"
-                strokeWidth="4"
-              />
-              <path
-                d="M68 30 V106 M101 30 V106 M35 55 H135 M35 80 H135"
-                stroke="#60a5fa"
-                strokeWidth="3"
-              />
-              <path
-                d="M35 116 H135 M35 111 V121 M135 111 V121"
-                stroke="#0f172a"
-                strokeWidth="3"
-              />
-            </>
-          )}
-        </svg>
-      </div>
-
-      <div className="absolute bottom-3 right-3 z-20 rounded-lg bg-blue-600 px-3 py-1.5 text-[10px] font-bold text-white shadow-md">
-        ARTICLE
-      </div>
-    </div>
-  );
-}
 
 export default function BlogPage() {
   return (
@@ -247,10 +130,16 @@ export default function BlogPage() {
                   href={article.href}
                   className="block h-full"
                 >
-                  <GuideIllustration
-                    type={article.type}
-                    title={article.imageTitle}
-                  />
+                  {article.image && (
+                    <div className="relative aspect-video w-full overflow-hidden rounded-t-2xl bg-slate-100">
+                      <img
+                        src={article.image}
+                        alt={article.title}
+                        loading="lazy"
+                        className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                      />
+                    </div>
+                  )}
 
                   <div className="p-4 sm:p-5">
                     <span className="text-xs font-bold uppercase tracking-wider text-blue-600">
@@ -445,4 +334,3 @@ export default function BlogPage() {
     </div>
   );
 }
-
