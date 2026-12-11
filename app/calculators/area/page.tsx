@@ -6,10 +6,10 @@ import AreaCalculator from "./AreaCalculator";
 import AreaGuide from "./AreaGuide";
 import { areaFaqs } from "./reference";
 
-const description = "Free area calculator for 8 shapes and irregular rooms. Add or subtract sections; get square feet, square meters, square yards and acres. No signup.";
+const description = "Calculate area instantly for rectangles, circles, triangles & irregular rooms. Get sq ft, acres, sq yards & m² with add/subtract sections—free, no signup.";
 
 export const metadata: Metadata = {
-  title: "Area Calculator: 8 Shapes, Square Feet & Acres",
+  title: "Free Area Calculator: Square Feet, Acres & 8 Shapes",
   description,
   keywords: [
     "area calculator",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     canonical: "/calculators/area",
   },
   openGraph: {
-    title: "Area Calculator: 8 Shapes, Square Feet & Acres",
+    title: "Free Area Calculator: Square Feet, Acres & 8 Shapes",
     description,
     url: "https://www.cornerspan.com/calculators/area",
     type: "website",
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Area Calculator: 8 Shapes, Square Feet & Acres",
+    title: "Free Area Calculator: Square Feet, Acres & 8 Shapes",
     description,
     images: ["/cornerspan-area-calculator-hero.webp"],
   },
