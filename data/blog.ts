@@ -80,6 +80,7 @@ function getPostImage(slug: string, calculatorHref: string): string | undefined 
 
   if (slug.includes("brick")) return articleImages["/guides/brick-calculation"]?.social || "/brick-calculator-infographic.webp";
   if (slug.includes("concrete")) return articleImages["/guides/concrete-volume"]?.social || "/concrete-calculator-infographic.webp";
+  if (slug.includes("l-shaped")) return "/l-shaped-room-square-footage.svg";
   if (slug.includes("square-footage")) return "/square-footage-guide.webp";
   if (slug.includes("trapezoid")) return "/trapezoid-area-guide.webp";
   if (slug.includes("roof-pitch")) return "/images/guides/roof-pitch-rise-run.webp";
