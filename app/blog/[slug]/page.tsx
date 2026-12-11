@@ -53,9 +53,9 @@ export async function generateMetadata({
       "https://www.cornerspan.com/trapezoid-area-guide.webp";
 
     return {
-      title: "How to Calculate the Area of a Trapezoid",
+      title: "Trapezoid Area Formula: Step-by-Step Examples",
       description:
-        "Learn the trapezoid area formula with step-by-step examples in square feet and square meters, a calculation table, and practical measurement tips.",
+        "Use the trapezoid area formula A = ½(a + b) × h with step-by-step examples in sq ft and m², a quick reference table, and common mistake checks.",
       keywords: [
         "trapezoid area",
         "area of a trapezoid",
@@ -71,7 +71,7 @@ export async function generateMetadata({
           "https://www.cornerspan.com/blog/trapezoid-area-calculation",
       },
       openGraph: {
-        title: "How to Calculate the Area of a Trapezoid",
+        title: "Trapezoid Area Formula: Step-by-Step Examples",
         description:
           "Learn the trapezoid area formula with worked examples, measurement guidance, and common mistakes.",
         type: "article",
@@ -83,13 +83,13 @@ export async function generateMetadata({
             url: imageUrl,
             width: 1672,
             height: 941,
-            alt: "How to Calculate the Area of a Trapezoid - CornerSpan",
+            alt: "Trapezoid Area Formula: Step-by-Step Examples - CornerSpan",
           },
         ],
       },
       twitter: {
         card: "summary_large_image",
-        title: "How to Calculate the Area of a Trapezoid | CornerSpan",
+        title: "Trapezoid Area Formula: Step-by-Step Examples | CornerSpan",
         description:
           "Understand the trapezoid area formula with clear examples in square feet and square meters.",
         images: [imageUrl],
