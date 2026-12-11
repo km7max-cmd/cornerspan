@@ -82,14 +82,14 @@ function getPostImage(slug: string, calculatorHref: string): string | undefined 
   if (slug.includes("concrete")) return articleImages["/guides/concrete-volume"]?.social || "/concrete-calculator-infographic.webp";
   if (slug.includes("square-footage")) return "/square-footage-guide.webp";
   if (slug.includes("trapezoid")) return "/trapezoid-area-guide.webp";
-  if (slug.includes("roof")) return "/images/guides/roof-pitch-rise-run.webp";
+  if (slug.includes("roof-pitch")) return "/images/guides/roof-pitch-rise-run.webp";
   if (slug.includes("cost") || slug.includes("budget")) return "/images/guides/construction-project-budget.webp";
   if (slug.includes("checklist") || slug.includes("material")) return "/images/guides/patio-material-takeoff.webp";
 
   if (calculatorHref.includes("concrete")) return "/concrete-calculator-infographic.webp";
   if (calculatorHref.includes("brick")) return "/brick-calculator-infographic.webp";
   if (calculatorHref.includes("square-footage")) return "/square-footage-guide.webp";
-  if (calculatorHref.includes("area")) return "/trapezoid-area-guide.webp";
+  if (calculatorHref.includes("area")) return "/cornerspan-area-calculator-hero.webp";
   if (calculatorHref.includes("roofing")) return "/roofing-calculator-hero.webp";
   if (calculatorHref.includes("paint")) return "/paint-calculator.webp";
   if (calculatorHref.includes("fence")) return "/cornerspan-fence-calculator-hero.webp";
