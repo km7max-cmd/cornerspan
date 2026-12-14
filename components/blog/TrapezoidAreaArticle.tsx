@@ -211,6 +211,9 @@ export default function TrapezoidAreaArticle() {
         <h1 className="max-w-4xl text-3xl font-extrabold leading-tight tracking-tight text-slate-950 sm:text-4xl lg:text-5xl">
           How to Calculate the Area of a Trapezoid
         </h1>
+        <p className="mt-2 text-sm text-slate-600">
+  By Krish · CornerSpan · Updated December 14, 2026
+</p>
 
         <p className="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
           Learn the trapezoid area formula, follow step-by-step examples in
