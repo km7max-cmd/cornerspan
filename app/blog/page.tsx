@@ -27,6 +27,8 @@ type Article = {
   category: string;
   href: string;
   image?: string;
+  publishedAt: string;
+  modifiedAt?: string;
   type: "concrete" | "brick" | "square" | "materials";
 };
 
@@ -52,6 +54,8 @@ const articles: Article[] = [...blogPosts]
       category: post.category,
       href: `/blog/${post.slug}`,
       image: post.image,
+      publishedAt: post.publishedAt,
+      modifiedAt: post.modifiedAt,
       type,
     };
   });
@@ -155,6 +159,10 @@ export default function BlogPage() {
                     <h3 className="mt-2 text-lg font-bold leading-6 text-slate-950">
                       {article.title}
                     </h3>
+
+                    <p className="mt-2 text-xs font-medium text-slate-500">
+                      By Krish · Updated <time dateTime={article.modifiedAt || article.publishedAt}>{new Date(`${article.modifiedAt || article.publishedAt}T12:00:00Z`).toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'})}</time>
+                    </p>
 
                     <p className="mt-2 text-sm leading-6 text-slate-600">
                       {article.description}
